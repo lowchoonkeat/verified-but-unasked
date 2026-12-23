@@ -62,4 +62,4 @@ file hashes differ from the ones recorded inside the case packs and run manifest
 
 ## License
 
-No license has been chosen yet; all rights reserved.
+The code and the synthetic data are released under the MIT License (see `LICENSE`).
