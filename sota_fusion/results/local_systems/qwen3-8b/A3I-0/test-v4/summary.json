@@ -1,0 +1,41 @@
+{
+  "model": "qwen3-8b",
+  "system": "A3I-0",
+  "pack": "test-v4",
+  "limit": null,
+  "workers": 2,
+  "n": 200,
+  "n_clear": 164,
+  "n_unclear": 36,
+  "correct": 0,
+  "false_stops": 0,
+  "correct_stops": 6,
+  "technical_failures": 34,
+  "universe_truncated": 123,
+  "statuses": {
+    "completed": 160,
+    "schema_invalid": 34,
+    "clarification": 6
+  },
+  "cases_with_model_call": 200,
+  "model_calls": 237,
+  "finish_reasons": {
+    "eos": 234,
+    "length": 3
+  },
+  "seconds_per_case": {
+    "mean": 22.05,
+    "median": 14.398,
+    "max": 206.93
+  },
+  "tokens": {
+    "prompt_tokens": {
+      "total": 1869914,
+      "max": 9708
+    },
+    "output_tokens": {
+      "total": 83289,
+      "max": 4096
+    }
+  }
+}

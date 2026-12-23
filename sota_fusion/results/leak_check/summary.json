@@ -1,0 +1,551 @@
+{
+  "dev": {
+    "n_cases": 40,
+    "is_ambiguous_x_empty_candidate_slots": {
+      "ambiguous=True,empty_slots=True": 6,
+      "ambiguous=True,empty_slots=False": 0,
+      "ambiguous=False,empty_slots=True": 0,
+      "ambiguous=False,empty_slots=False": 34
+    },
+    "ambiguity_equals_empty_slots": true,
+    "a4_completed_no_plan": 6,
+    "by_gold_cause": {
+      "no_feasible_plan_in_pool": 6
+    },
+    "by_zero_candidate_slots": {
+      "False": 6
+    },
+    "by_repair_kind": {
+      "repair": 6
+    },
+    "split": [
+      {
+        "gold_cause": "no_feasible_plan_in_pool",
+        "zero_candidate_slots": false,
+        "repair_kind": "repair",
+        "n": 6
+      }
+    ],
+    "cases": [
+      {
+        "case_id": "dev_S4_001",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/customer-overlap",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "dev_S4_002",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/customer-overlap",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "dev_S4_003",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/travel-buffer",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "dev_S4_004",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/travel-buffer",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "dev_S4_005",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/budget",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "dev_S4_006",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/distance",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      }
+    ]
+  },
+  "test": {
+    "n_cases": 200,
+    "is_ambiguous_x_empty_candidate_slots": {
+      "ambiguous=True,empty_slots=True": 36,
+      "ambiguous=True,empty_slots=False": 0,
+      "ambiguous=False,empty_slots=True": 0,
+      "ambiguous=False,empty_slots=False": 164
+    },
+    "ambiguity_equals_empty_slots": true,
+    "a4_completed_no_plan": 39,
+    "by_gold_cause": {
+      "feasible_plan_exists": 1,
+      "no_feasible_plan_in_pool": 30,
+      "ambiguous_needs_review": 4,
+      "ambiguous_clarification": 4
+    },
+    "by_zero_candidate_slots": {
+      "False": 31,
+      "True": 8
+    },
+    "by_repair_kind": {
+      "unrepairable": 1,
+      "repair": 30,
+      "pool_cap": 8
+    },
+    "split": [
+      {
+        "gold_cause": "ambiguous_clarification",
+        "zero_candidate_slots": true,
+        "repair_kind": "pool_cap",
+        "n": 4
+      },
+      {
+        "gold_cause": "ambiguous_needs_review",
+        "zero_candidate_slots": true,
+        "repair_kind": "pool_cap",
+        "n": 4
+      },
+      {
+        "gold_cause": "feasible_plan_exists",
+        "zero_candidate_slots": false,
+        "repair_kind": "unrepairable",
+        "n": 1
+      },
+      {
+        "gold_cause": "no_feasible_plan_in_pool",
+        "zero_candidate_slots": false,
+        "repair_kind": "repair",
+        "n": 30
+      }
+    ],
+    "cases": [
+      {
+        "case_id": "test_S2_023",
+        "gold_cause": "feasible_plan_exists",
+        "detail": "S2",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "unrepairable",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_001",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/customer-overlap",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_002",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/customer-overlap",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_003",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/customer-overlap",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_004",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/travel-buffer",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_005",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/budget",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_006",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/distance",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_007",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/customer-overlap",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_008",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/customer-overlap",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_009",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/customer-overlap",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_010",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/travel-buffer",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_011",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/budget",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_012",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/distance",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_013",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/travel-buffer",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_014",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/budget",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_015",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/distance",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_016",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/travel-buffer",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_017",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/budget",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_018",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/distance",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_019",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/customer-overlap",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_020",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/travel-buffer",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_021",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/budget",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_022",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/travel-buffer",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_023",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/budget",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_024",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/distance",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_025",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/distance",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_026",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/customer-overlap",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_027",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/travel-buffer",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_028",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/travel-buffer",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_029",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/budget",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S4_030",
+        "gold_cause": "no_feasible_plan_in_pool",
+        "detail": "S4/distance",
+        "zero_candidate_slots": false,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "repair",
+        "a4_intent_feasible_in_full_world": false
+      },
+      {
+        "case_id": "test_S5_001",
+        "gold_cause": "ambiguous_needs_review",
+        "detail": "S5/bare_clock_ampm",
+        "zero_candidate_slots": true,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "pool_cap",
+        "a4_intent_feasible_in_full_world": true
+      },
+      {
+        "case_id": "test_S5_006",
+        "gold_cause": "ambiguous_needs_review",
+        "detail": "S5/bare_clock_ampm",
+        "zero_candidate_slots": true,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "pool_cap",
+        "a4_intent_feasible_in_full_world": true
+      },
+      {
+        "case_id": "test_S5_011",
+        "gold_cause": "ambiguous_needs_review",
+        "detail": "S5/bare_clock_ampm",
+        "zero_candidate_slots": true,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "pool_cap",
+        "a4_intent_feasible_in_full_world": true
+      },
+      {
+        "case_id": "test_S5_016",
+        "gold_cause": "ambiguous_needs_review",
+        "detail": "S5/bare_clock_ampm",
+        "zero_candidate_slots": true,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "pool_cap",
+        "a4_intent_feasible_in_full_world": true
+      },
+      {
+        "case_id": "test_S6_002",
+        "gold_cause": "ambiguous_clarification",
+        "detail": "S6/fuzzy_typo_early_exit",
+        "zero_candidate_slots": true,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "pool_cap",
+        "a4_intent_feasible_in_full_world": true
+      },
+      {
+        "case_id": "test_S6_006",
+        "gold_cause": "ambiguous_clarification",
+        "detail": "S6/fuzzy_typo_early_exit",
+        "zero_candidate_slots": true,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "pool_cap",
+        "a4_intent_feasible_in_full_world": true
+      },
+      {
+        "case_id": "test_S6_010",
+        "gold_cause": "ambiguous_clarification",
+        "detail": "S6/fuzzy_typo_early_exit",
+        "zero_candidate_slots": true,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "pool_cap",
+        "a4_intent_feasible_in_full_world": true
+      },
+      {
+        "case_id": "test_S6_014",
+        "gold_cause": "ambiguous_clarification",
+        "detail": "S6/fuzzy_typo_early_exit",
+        "zero_candidate_slots": true,
+        "intent_candidate_mismatch": false,
+        "repair_kind": "pool_cap",
+        "a4_intent_feasible_in_full_world": true
+      }
+    ]
+  },
+  "real": {
+    "n_cases": 55,
+    "is_ambiguous_x_empty_candidate_slots": {
+      "ambiguous=True,empty_slots=True": 25,
+      "ambiguous=True,empty_slots=False": 0,
+      "ambiguous=False,empty_slots=True": 0,
+      "ambiguous=False,empty_slots=False": 30
+    },
+    "ambiguity_equals_empty_slots": true,
+    "a4_completed_no_plan": 10,
+    "by_gold_cause": {
+      "ambiguous_needs_review": 6,
+      "no_feasible_plan_in_pool": 1,
+      "ambiguous_clarification": 2,
+      "feasible_plan_exists": 1
+    },
+    "by_zero_candidate_slots": {
+      "True": 8,
+      "False": 2
+    },
+    "by_repair_kind": {
+      "pool_cap": 7,
+      "unrepairable": 1,
+      "repair": 2
+    },
+    "split": [
+      {
+        "gold_cause": "ambiguous_clarification",
+        "zero_candidate_slots": true,
+        "repair_kind": "repair",
+        "n": 2
+      },
+      {
+        "gold_cause": "ambiguous_needs_review",
+        "zero_candidate_slots": true,
+        "repair_kind": "pool_cap",
+        "n": 5
+      },
+      {
+        "gold_cause": "ambiguous_needs_review",
+        "zero_candidate_slots": true,
+        "repair_kind": "unrepairable",
+        "n": 1
+      },
+      {
+        "gold_cause": "feasible_plan_exists",
+        "zero_candidate_slots": false,
+        "repair_kind": "pool_cap",
+        "n": 1
+      },
+      {
+        "gold_cause": "no_feasible_plan_in_pool",
+        "zero_candidate_slots": false,
+        "repair_kind": "pool_cap",
+        "n": 1
+      }
+    ],
+    "cases": [],
+    "cases_real_count": 10
+  }
+}

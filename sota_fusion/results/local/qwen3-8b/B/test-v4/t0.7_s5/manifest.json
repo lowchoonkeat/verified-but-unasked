@@ -1,0 +1,53 @@
+{
+  "model": "qwen3-8b",
+  "model_file": "Qwen3-8B-Q4_K_M.gguf",
+  "quantization": "Q4_K_M",
+  "gguf_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+  "llama_cpp_build": "b13605-2cd6e67b0",
+  "server": {
+    "cmd": [
+      "<ROOT>\\local_models\\llama\\llama-server.exe",
+      "-m",
+      "<ROOT>\\local_models\\gguf\\Qwen3-8B-Q4_K_M.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8077",
+      "-ngl",
+      "999",
+      "--parallel",
+      "4",
+      "-c",
+      "16384",
+      "--jinja"
+    ],
+    "slots": 4,
+    "ctx_per_slot": 4096,
+    "n_ctx_per_slot": 4096
+  },
+  "sampling": {
+    "temperature": 0.7,
+    "seed": 5,
+    "max_tokens": 2048,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "cache_prompt": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "workers": 4,
+  "condition": "B",
+  "adapter_config_id": "b-formaliser-v1",
+  "pack": "test-v4",
+  "split": "held_out",
+  "n_cases": 200,
+  "pack_sha256": "af243ddc2c80253ce704d609dc20b6058c38b05004fe17a632d2026068aafc15",
+  "system_sha256": "f141e416f25ab8d315e9a2d88e50f02305a7906b2157f81e83fd8c0d464e747c",
+  "schema_sha256": "f41fe1293872600241c93976cb2df361dec06a3f54d0e6d238c68cfb7ef47c27",
+  "schema_sent_sha256": "b4c97f93bda0b9d76562181f1f0e5f7f5dee20034a3b569db75e2786376da441",
+  "plan_sha256": "59f59e86fe993733168b425b4b14c60e126ef21364464f8867d756fd31844285",
+  "created_utc": "2026-12-22T17:15:30.426145+00:00"
+}

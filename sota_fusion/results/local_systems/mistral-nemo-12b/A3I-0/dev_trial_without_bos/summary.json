@@ -1,0 +1,38 @@
+{
+  "model": "mistral-nemo-12b",
+  "system": "A3I-0",
+  "pack": "dev-v4",
+  "limit": 6,
+  "workers": 1,
+  "n": 6,
+  "n_clear": 6,
+  "n_unclear": 0,
+  "correct": 0,
+  "false_stops": 0,
+  "correct_stops": 0,
+  "technical_failures": 0,
+  "universe_truncated": 4,
+  "statuses": {
+    "completed": 6
+  },
+  "cases_with_model_call": 6,
+  "model_calls": 7,
+  "finish_reasons": {
+    "eos": 7
+  },
+  "seconds_per_case": {
+    "mean": 25.34,
+    "median": 17.147,
+    "max": 79.48
+  },
+  "tokens": {
+    "prompt_tokens": {
+      "total": 61412,
+      "max": 9830
+    },
+    "output_tokens": {
+      "total": 3440,
+      "max": 1799
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "model": "mistral-nemo-12b",
+  "system": "A3I-0",
+  "pack": "dev-v4",
+  "split": "dev",
+  "limit": 6,
+  "n_cases": 6,
+  "gguf_sha256": "7c1a10d202d8788dbe5628dc962254d10654c853cae6aaeca0618f05490d4a46",
+  "llama_cpp_build": "b13605-2cd6e67b0",
+  "ctx_per_slot": 16384,
+  "server": {
+    "cmd": [
+      "<ROOT>\\local_models\\llama\\llama-server.exe",
+      "-m",
+      "<ROOT>\\local_models\\gguf\\Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8077",
+      "-ngl",
+      "999",
+      "--parallel",
+      "1",
+      "-c",
+      "16384",
+      "--jinja"
+    ],
+    "slots": 1,
+    "n_ctx_per_slot": 16384
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "seed": 0,
+    "max_tokens": 4096,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "cache_prompt": false
+  },
+  "pack_sha256": "01b25dcbe59bbb2bfe2a0122ba183f2af035c16f2e233b6c9d265ed820144b17",
+  "system_prompt_sha256": "49b0a8d2df75f7e7814fc8626a3f3b0ff8f2f6ea0363ae88aee912e3b7dd0714",
+  "schema_sha256": "dd747e9c090b6add6b8330b64d3cb4a5e657be6e0cef58a44da6876be4346f63",
+  "schema_sent_sha256": "78a1bb4ea873938cdfab91ba7b4c24dce412919c50ca2c117572997d89604aed",
+  "adapter_config_hash_repo": "1b5826a51cec82e6793cec4a2dc4e588d1532d9fd06414463c6876c2678f7c94",
+  "adapter_config_hash_run": "e490359a63799a0445d96785fa29837e473ee378b9ac6db745a581397ded5210",
+  "relaxed_limits": {
+    "deadline_seconds": 3600
+  },
+  "plan_sha256": "c2c292e33b96f6772318689bd598620f3b93f8445bad704910c8e35c4ad3cb26",
+  "created_utc": "2026-12-23T00:27:47.804093+00:00"
+}

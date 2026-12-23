@@ -1,0 +1,106 @@
+{
+ "seed": 20261223,
+ "per_group": 30,
+ "set_cap": 10,
+ "max_draws": 200000,
+ "clock": "2025-07-15T09:00:00+08:00",
+ "sampling": "pure random draws filtered by the plan's rules; nothing is built from a feasible plan. A vectorised screen rejects draws; every accepted case is computed by repair.repair",
+ "ranges": {
+  "services": "2 or 3 (equal chance) of Hair, Nail, Facial, Badminton, Gym, Swimming",
+  "dates": [
+   "2025-07-16",
+   "2025-07-17",
+   "2025-07-18"
+  ],
+  "window_start": [
+   "08:30",
+   "20:00"
+  ],
+  "window_length_minutes": [
+   60,
+   360
+  ],
+  "window_step_minutes": 30,
+  "latest_end": "21:00",
+  "budget_rm": [
+   47,
+   242
+  ],
+  "distance_km": [
+   0.5,
+   9.4
+  ],
+  "distance_step_km": 0.1,
+  "p_order_budget_distance": 0.5,
+  "order": "a random order of all requested services"
+ },
+ "generation": {
+  "draws": 52032,
+  "filled_at_draw": {
+   "2": 190,
+   "3": 52032
+  },
+  "reached": {
+   "2": 30,
+   "3": 30
+  },
+  "rejected": {
+   "duplicate": 508,
+   "feasible": 16942,
+   "needs_1": 25373,
+   "needs_2_group_full": 8447,
+   "needs_3_set_cap": 702
+  }
+ },
+ "changed_sets": {
+  "1": {
+   "budget": 7,
+   "distance": 7,
+   "time_end": 14,
+   "time_start": 2
+  },
+  "2": {
+   "budget+distance": 1,
+   "time_end+budget": 9,
+   "time_end+distance": 9,
+   "time_start+budget": 4,
+   "time_start+distance": 7
+  },
+  "3": {
+   "order+budget+distance": 10,
+   "time_end+budget+distance": 10,
+   "time_start+budget+distance": 10
+  }
+ },
+ "services_per_case": {
+  "1": {
+   "2": 30
+  },
+  "2": {
+   "2": 12,
+   "3": 18
+  },
+  "3": {
+   "2": 3,
+   "3": 27
+  }
+ },
+ "plan_sha256": "1e470aa6c2ed2182cb35e2fb6e14f4b5cd5dd7441f24222e1b95cd19bb988c66",
+ "code_sha256": {
+  "repair_hard_cases.py": "d709199d0e941a470e695b668140d4bb60ce016d1af4c18b6d01b2950bc5c7e5",
+  "repair.py": "f71c7a13cde56ae8f37707199d611feca21fe6b314778822251b629ace2089cc",
+  "smt_core.py": "d6862ecc553a13d3e6ffc2f1eb94299ad68fc4084acace0ad2826a57aec6eb15",
+  "sfcommon.py": "734091dcb94837d93b39b47df8009be09956d95cd3af1718a3c07418a9384313",
+  "llm_repair.py": "a36ea623ac93a1cad5f7d59e240388f0a95eab6cde527c19ef80ee87668d9551"
+ },
+ "world": {
+  "snapshot": "world_2025_07_15_real14d.json",
+  "snapshot_sha256": "e1469585b31e6730e9af5b9ad2cc933b279edcd4cbf13f1666f4f04f73b29075",
+  "dates": [
+   "2025-07-16",
+   "2025-07-29"
+  ],
+  "slots": 5656
+ },
+ "cases_sha256": "5476bcb9f06ac3ea5344a1c2c4d0db59076c896c19c767c6fe605224cf933f9f"
+}

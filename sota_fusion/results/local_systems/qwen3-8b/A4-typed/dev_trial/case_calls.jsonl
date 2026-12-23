@@ -1,0 +1,6 @@
+{"case_id": "dev_S1_001", "calls": [{"key": "42a30653d4f851204442e219324482fcb695b3c2e53af5a5320bf0d0fbb3dba0", "cached": false, "finish_reason": "stop", "seconds": 1.619, "prompt_tokens": 920, "output_tokens": 14}]}
+{"case_id": "dev_S1_002", "calls": [{"key": "964fcae5b15849535abd321372bb4cc7d511348e33e8ae2df01b1349d31fde3a", "cached": false, "finish_reason": "stop", "seconds": 0.726, "prompt_tokens": 923, "output_tokens": 14}]}
+{"case_id": "dev_S1_003", "calls": [{"key": "be3bdd527dd8e18d7afaa53d54cedf33624a0216ebd6cde4e9d184ed4d5fd72b", "cached": false, "finish_reason": "stop", "seconds": 1.485, "prompt_tokens": 940, "output_tokens": 58}]}
+{"case_id": "dev_S1_004", "calls": []}
+{"case_id": "dev_S1_005", "calls": [{"key": "888da149a25f484dafec3cb3f794f78bd1c822b198a8a4251869e171946dffc7", "cached": false, "finish_reason": "stop", "seconds": 0.758, "prompt_tokens": 938, "output_tokens": 14}]}
+{"case_id": "dev_S1_006", "calls": [{"key": "d021f61a7c4b5bcb74869debfe2c315498ca214ea28f3ee5d006b5c50f6b5dd4", "cached": false, "finish_reason": "stop", "seconds": 1.854, "prompt_tokens": 912, "output_tokens": 80}]}

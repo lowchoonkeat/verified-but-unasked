@@ -1,0 +1,308 @@
+{
+  "schema_version": "iars-scoring-v4-4code",
+  "dataset": "option-a-pack-v4",
+  "split": "dev",
+  "violation_codes": [
+    "customer-overlap",
+    "travel-buffer",
+    "budget",
+    "distance"
+  ],
+  "conditions": {
+    "A3I-0": {
+      "config_id": "a3i-1-tomtom-4code-35fl",
+      "oracle_intent_used": false,
+      "strata": {
+        "all": {
+          "denominators": {
+            "n_total": 40,
+            "n_completed": 24,
+            "n_feasible_completed": 11,
+            "n_clear": 34,
+            "n_ambiguous": 6
+          },
+          "outcome_counts": {
+            "correct": 10,
+            "incorrect_feasible": 12,
+            "incorrect_clashing": 2,
+            "needs_review_or_clarification": 4,
+            "unsupported_input": 0,
+            "technical_failure": 12
+          },
+          "end_to_end": {
+            "solving_rate": 0.25,
+            "top1_best_match_rate": 0.55,
+            "top1_feasibility_rate": 0.9166666666666666,
+            "mean_utility_regret": 0.0
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.4166666666666667,
+            "automation_coverage": 0.6,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": 0.6666666666666666
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.55,
+            "intent_field_f1": {
+              "services": 1.0,
+              "date": 0.9787234042553191,
+              "time": 0.9777777777777777,
+              "order": 1.0,
+              "budget": 1.0,
+              "distance": 1.0
+            },
+            "plan_binary_feasible_f1": 1.0,
+            "plan_violation_macro_f1": 0.9044979467290253,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 0.8286516853932584,
+              "travel-buffer": 0.7893401015228426,
+              "budget": 1.0,
+              "distance": 1.0
+            }
+          }
+        },
+        "full_universe": {
+          "denominators": {
+            "n_total": 15,
+            "n_completed": 10,
+            "n_feasible_completed": 6,
+            "n_clear": 14,
+            "n_ambiguous": 1
+          },
+          "outcome_counts": {
+            "correct": 8,
+            "incorrect_feasible": 2,
+            "incorrect_clashing": 0,
+            "needs_review_or_clarification": 1,
+            "unsupported_input": 0,
+            "technical_failure": 4
+          },
+          "end_to_end": {
+            "solving_rate": 0.5333333333333333,
+            "top1_best_match_rate": 0.6666666666666666,
+            "top1_feasibility_rate": 1.0,
+            "mean_utility_regret": 0.0
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.8,
+            "automation_coverage": 0.6666666666666666,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": 1.0
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.6666666666666666,
+            "intent_field_f1": {
+              "services": 1.0,
+              "date": 1.0,
+              "time": 1.0,
+              "order": 1.0,
+              "budget": null,
+              "distance": null
+            },
+            "plan_binary_feasible_f1": 1.0,
+            "plan_violation_macro_f1": 0.9857142857142858,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 0.9714285714285714,
+              "travel-buffer": 1.0,
+              "budget": null,
+              "distance": null
+            }
+          }
+        },
+        "universe_truncated_matched": {
+          "denominators": {
+            "n_total": 25,
+            "n_completed": 14,
+            "n_feasible_completed": 5,
+            "n_clear": 20,
+            "n_ambiguous": 5
+          },
+          "outcome_counts": {
+            "correct": 2,
+            "incorrect_feasible": 10,
+            "incorrect_clashing": 2,
+            "needs_review_or_clarification": 3,
+            "unsupported_input": 0,
+            "technical_failure": 8
+          },
+          "end_to_end": {
+            "solving_rate": 0.08,
+            "top1_best_match_rate": 0.48,
+            "top1_feasibility_rate": 0.8571428571428571,
+            "mean_utility_regret": 0.0
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.14285714285714285,
+            "automation_coverage": 0.56,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": 0.6
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.48,
+            "intent_field_f1": {
+              "services": 1.0,
+              "date": 0.9629629629629629,
+              "time": 0.96,
+              "order": 1.0,
+              "budget": 1.0,
+              "distance": 1.0
+            },
+            "plan_binary_feasible_f1": 1.0,
+            "plan_violation_macro_f1": 0.8865474740859742,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 0.8039538714991763,
+              "travel-buffer": 0.7422360248447205,
+              "budget": 1.0,
+              "distance": 1.0
+            }
+          }
+        },
+        "form_representable": {
+          "denominators": {
+            "n_total": 33,
+            "n_completed": 22,
+            "n_feasible_completed": 11,
+            "n_clear": 33,
+            "n_ambiguous": 0
+          },
+          "outcome_counts": {
+            "correct": 10,
+            "incorrect_feasible": 12,
+            "incorrect_clashing": 0,
+            "needs_review_or_clarification": 0,
+            "unsupported_input": 0,
+            "technical_failure": 11
+          },
+          "end_to_end": {
+            "solving_rate": 0.30303030303030304,
+            "top1_best_match_rate": 0.6666666666666666,
+            "top1_feasibility_rate": 1.0,
+            "mean_utility_regret": 0.0
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.45454545454545453,
+            "automation_coverage": 0.6666666666666666,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": null
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.6666666666666666,
+            "intent_field_f1": {
+              "services": 1.0,
+              "date": 1.0,
+              "time": 1.0,
+              "order": 1.0,
+              "budget": 1.0,
+              "distance": 1.0
+            },
+            "plan_binary_feasible_f1": 1.0,
+            "plan_violation_macro_f1": 0.9044979467290253,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 0.8286516853932584,
+              "travel-buffer": 0.7893401015228426,
+              "budget": 1.0,
+              "distance": 1.0
+            }
+          }
+        },
+        "feasible_exists": {
+          "denominators": {
+            "n_total": 21,
+            "n_completed": 11,
+            "n_feasible_completed": 11,
+            "n_clear": 21,
+            "n_ambiguous": 0
+          },
+          "outcome_counts": {
+            "correct": 5,
+            "incorrect_feasible": 6,
+            "incorrect_clashing": 0,
+            "needs_review_or_clarification": 0,
+            "unsupported_input": 0,
+            "technical_failure": 10
+          },
+          "end_to_end": {
+            "solving_rate": 0.23809523809523808,
+            "top1_best_match_rate": 0.5238095238095238,
+            "top1_feasibility_rate": 1.0,
+            "mean_utility_regret": 0.0
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.45454545454545453,
+            "automation_coverage": 0.5238095238095238,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": null
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.5238095238095238,
+            "intent_field_f1": {
+              "services": 1.0,
+              "date": 1.0,
+              "time": 1.0,
+              "order": 1.0,
+              "budget": 1.0,
+              "distance": 1.0
+            },
+            "plan_binary_feasible_f1": 1.0,
+            "plan_violation_macro_f1": 0.9489784614410737,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 0.8758169934640523,
+              "travel-buffer": 0.9200968523002422,
+              "budget": 1.0,
+              "distance": 1.0
+            }
+          }
+        },
+        "infeasible": {
+          "denominators": {
+            "n_total": 19,
+            "n_completed": 13,
+            "n_feasible_completed": 0,
+            "n_clear": 13,
+            "n_ambiguous": 6
+          },
+          "outcome_counts": {
+            "correct": 5,
+            "incorrect_feasible": 6,
+            "incorrect_clashing": 2,
+            "needs_review_or_clarification": 4,
+            "unsupported_input": 0,
+            "technical_failure": 2
+          },
+          "end_to_end": {
+            "solving_rate": 0.2631578947368421,
+            "top1_best_match_rate": 0.5789473684210527,
+            "top1_feasibility_rate": 0.8461538461538461,
+            "mean_utility_regret": null
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.38461538461538464,
+            "automation_coverage": 0.6842105263157895,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": 0.6666666666666666
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.5789473684210527,
+            "intent_field_f1": {
+              "services": 1.0,
+              "date": 0.96,
+              "time": 0.9565217391304348,
+              "order": 1.0,
+              "budget": 1.0,
+              "distance": 1.0
+            },
+            "plan_binary_feasible_f1": null,
+            "plan_violation_macro_f1": 0.8596091954022989,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 0.7931034482758621,
+              "travel-buffer": 0.6453333333333333,
+              "budget": 1.0,
+              "distance": 1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_comparisons": []
+}

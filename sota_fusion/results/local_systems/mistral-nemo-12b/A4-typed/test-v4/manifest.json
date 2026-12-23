@@ -1,0 +1,276 @@
+{
+  "model": "mistral-nemo-12b",
+  "system": "A4-typed",
+  "pack": "test-v4",
+  "split": "held_out",
+  "limit": null,
+  "n_cases": 200,
+  "gguf_sha256": "7c1a10d202d8788dbe5628dc962254d10654c853cae6aaeca0618f05490d4a46",
+  "llama_cpp_build": "b13605-2cd6e67b0",
+  "ctx_per_slot": 16384,
+  "server": {
+    "cmd": [
+      "<ROOT>\\local_models\\llama\\llama-server.exe",
+      "-m",
+      "<ROOT>\\local_models\\gguf\\Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8077",
+      "-ngl",
+      "999",
+      "--parallel",
+      "1",
+      "-c",
+      "16384",
+      "--jinja"
+    ],
+    "slots": 1,
+    "n_ctx_per_slot": 16384
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "seed": 0,
+    "max_tokens": 2048,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "cache_prompt": false
+  },
+  "pack_sha256": "af243ddc2c80253ce704d609dc20b6058c38b05004fe17a632d2026068aafc15",
+  "system_prompt_sha256": "a3755364657ff24f3beeffecba2b762d7b9941b1b5e446003dc70cd7c7909dc2",
+  "schema_sha256": "fdf87a21e0ba4cb308e8175cb1bd26275850e8bb72dcd8ac51fc72aa93ee6edc",
+  "schema_sent_sha256": "9076f17c9032df724aa36c2fa300a1e92d252ef9dc090a063374273f74680c13",
+  "adapter_config_hash_repo": "7aa0ce5dd468feacdc555dd561b34894e33293a3264c70429d15159956cbc352",
+  "adapter_config_hash_run": "4c5a3a2c6ecb3f34cd6708b9e72ed4282b959e817030f6ebc96ed3e356a0b4b9",
+  "relaxed_limits": {
+    "per_attempt_timeout_seconds": 900.0,
+    "total_budget_seconds": 3600.0
+  },
+  "plan_sha256": "a8c84d2790933312c209de9bd9832b27f24e56141c76560fea928a44c929b826",
+  "schema_sent": {
+    "type": "object",
+    "required": [
+      "proposals"
+    ],
+    "properties": {
+      "proposals": {
+        "type": "array",
+        "items": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "enum": [
+                    "services"
+                  ]
+                },
+                "value_json": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "Hair",
+                      "Nail",
+                      "Facial",
+                      "Badminton",
+                      "Gym",
+                      "Swimming"
+                    ]
+                  }
+                },
+                "source_quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "field",
+                "value_json",
+                "source_quote"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "enum": [
+                    "date"
+                  ]
+                },
+                "value_json": {
+                  "type": "string",
+                  "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+                },
+                "source_quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "field",
+                "value_json",
+                "source_quote"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "enum": [
+                    "time"
+                  ]
+                },
+                "value_json": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "start": {
+                          "type": "string",
+                          "pattern": "^[0-2][0-9]:[0-5][0-9]$"
+                        },
+                        "end": {
+                          "type": "string",
+                          "pattern": "^[0-2][0-9]:[0-5][0-9]$"
+                        }
+                      },
+                      "required": [
+                        "start",
+                        "end"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "start": {
+                          "type": "string",
+                          "pattern": "^[0-2][0-9]:[0-5][0-9]$"
+                        }
+                      },
+                      "required": [
+                        "start"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "end": {
+                          "type": "string",
+                          "pattern": "^[0-2][0-9]:[0-5][0-9]$"
+                        }
+                      },
+                      "required": [
+                        "end"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                "source_quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "field",
+                "value_json",
+                "source_quote"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "enum": [
+                    "order"
+                  ]
+                },
+                "value_json": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "Hair",
+                      "Nail",
+                      "Facial",
+                      "Badminton",
+                      "Gym",
+                      "Swimming"
+                    ]
+                  },
+                  "minItems": 2
+                },
+                "source_quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "field",
+                "value_json",
+                "source_quote"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "enum": [
+                    "budget"
+                  ]
+                },
+                "value_json": {
+                  "type": "number"
+                },
+                "source_quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "field",
+                "value_json",
+                "source_quote"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "enum": [
+                    "distance"
+                  ]
+                },
+                "value_json": {
+                  "type": "number"
+                },
+                "source_quote": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "field",
+                "value_json",
+                "source_quote"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      }
+    }
+  },
+  "typed_plan_sha256": "1b0c65bf51f2d77c4fa1a3a16f5494490e6b75096c3413fcbc2744843a296fe9",
+  "created_utc": "2026-12-23T02:22:45.394072+00:00"
+}

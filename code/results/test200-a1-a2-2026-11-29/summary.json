@@ -1,0 +1,476 @@
+{
+  "schema_version": "iars-scoring-v4-4code",
+  "dataset": "option-a-pack-v3",
+  "split": "held_out",
+  "violation_codes": [
+    "customer-overlap",
+    "travel-buffer",
+    "budget",
+    "distance"
+  ],
+  "conditions": {
+    "A1": {
+      "config_id": "a1-form-sequential-greedy-stateless",
+      "oracle_intent_used": true,
+      "strata": {
+        "all": {
+          "denominators": {
+            "n_total": 200,
+            "n_completed": 160,
+            "n_feasible_completed": 39,
+            "n_clear": 164,
+            "n_ambiguous": 36
+          },
+          "outcome_counts": {
+            "correct": 24,
+            "incorrect_feasible": 31,
+            "incorrect_clashing": 105,
+            "needs_review_or_clarification": 0,
+            "unsupported_input": 40,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": 0.12,
+            "top1_best_match_rate": 0.12,
+            "top1_feasibility_rate": 0.34375,
+            "mean_utility_regret": 0.12977564102564104
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.15,
+            "automation_coverage": 0.8,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": 0.0
+          },
+          "subtask_fidelity": null
+        },
+        "full_universe": {
+          "denominators": {
+            "n_total": 200,
+            "n_completed": 160,
+            "n_feasible_completed": 39,
+            "n_clear": 164,
+            "n_ambiguous": 36
+          },
+          "outcome_counts": {
+            "correct": 24,
+            "incorrect_feasible": 31,
+            "incorrect_clashing": 105,
+            "needs_review_or_clarification": 0,
+            "unsupported_input": 40,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": 0.12,
+            "top1_best_match_rate": 0.12,
+            "top1_feasibility_rate": 0.34375,
+            "mean_utility_regret": 0.12977564102564104
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.15,
+            "automation_coverage": 0.8,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": 0.0
+          },
+          "subtask_fidelity": null
+        },
+        "universe_truncated_matched": {
+          "denominators": {
+            "n_total": 0,
+            "n_completed": 0,
+            "n_feasible_completed": 0,
+            "n_clear": 0,
+            "n_ambiguous": 0
+          },
+          "outcome_counts": {
+            "correct": 0,
+            "incorrect_feasible": 0,
+            "incorrect_clashing": 0,
+            "needs_review_or_clarification": 0,
+            "unsupported_input": 0,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": null,
+            "top1_best_match_rate": null,
+            "top1_feasibility_rate": null,
+            "mean_utility_regret": null
+          },
+          "selective_risk": {
+            "selective_accuracy": null,
+            "automation_coverage": null,
+            "false_abstention_rate": null,
+            "safe_abstention_rate": null
+          },
+          "subtask_fidelity": null
+        },
+        "form_representable": {
+          "denominators": {
+            "n_total": 160,
+            "n_completed": 160,
+            "n_feasible_completed": 39,
+            "n_clear": 160,
+            "n_ambiguous": 0
+          },
+          "outcome_counts": {
+            "correct": 24,
+            "incorrect_feasible": 31,
+            "incorrect_clashing": 105,
+            "needs_review_or_clarification": 0,
+            "unsupported_input": 0,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": 0.15,
+            "top1_best_match_rate": 0.15,
+            "top1_feasibility_rate": 0.34375,
+            "mean_utility_regret": 0.12977564102564104
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.15,
+            "automation_coverage": 1.0,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": null
+          },
+          "subtask_fidelity": null
+        },
+        "feasible_exists": {
+          "denominators": {
+            "n_total": 134,
+            "n_completed": 130,
+            "n_feasible_completed": 39,
+            "n_clear": 134,
+            "n_ambiguous": 0
+          },
+          "outcome_counts": {
+            "correct": 8,
+            "incorrect_feasible": 31,
+            "incorrect_clashing": 91,
+            "needs_review_or_clarification": 0,
+            "unsupported_input": 4,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": 0.05970149253731343,
+            "top1_best_match_rate": 0.05970149253731343,
+            "top1_feasibility_rate": 0.3,
+            "mean_utility_regret": 0.12977564102564104
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.06153846153846154,
+            "automation_coverage": 0.9701492537313433,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": null
+          },
+          "subtask_fidelity": null
+        },
+        "infeasible": {
+          "denominators": {
+            "n_total": 66,
+            "n_completed": 30,
+            "n_feasible_completed": 0,
+            "n_clear": 30,
+            "n_ambiguous": 36
+          },
+          "outcome_counts": {
+            "correct": 16,
+            "incorrect_feasible": 0,
+            "incorrect_clashing": 14,
+            "needs_review_or_clarification": 0,
+            "unsupported_input": 36,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": 0.24242424242424243,
+            "top1_best_match_rate": 0.24242424242424243,
+            "top1_feasibility_rate": 0.5333333333333333,
+            "mean_utility_regret": null
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.5333333333333333,
+            "automation_coverage": 0.45454545454545453,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": 0.0
+          },
+          "subtask_fidelity": null
+        }
+      }
+    },
+    "A2": {
+      "config_id": "a2-grammar-4code",
+      "oracle_intent_used": false,
+      "strata": {
+        "all": {
+          "denominators": {
+            "n_total": 200,
+            "n_completed": 170,
+            "n_feasible_completed": 130,
+            "n_clear": 164,
+            "n_ambiguous": 36
+          },
+          "outcome_counts": {
+            "correct": 159,
+            "incorrect_feasible": 1,
+            "incorrect_clashing": 10,
+            "needs_review_or_clarification": 27,
+            "unsupported_input": 3,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": 0.795,
+            "top1_best_match_rate": 0.8,
+            "top1_feasibility_rate": 0.9411764705882353,
+            "mean_utility_regret": 0.0
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.9352941176470588,
+            "automation_coverage": 0.85,
+            "false_abstention_rate": 0.012195121951219513,
+            "safe_abstention_rate": 0.6944444444444444
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.815,
+            "intent_field_f1": {
+              "services": 0.9947089947089947,
+              "date": 0.9941176470588236,
+              "time": 1.0,
+              "order": 0.9672131147540983,
+              "budget": 1.0,
+              "distance": 1.0
+            },
+            "plan_binary_feasible_f1": 0.9739869934967483,
+            "plan_violation_macro_f1": 0.9991436120267254,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 0.9992095713721122,
+              "travel-buffer": 0.9973648767347895,
+              "budget": 1.0,
+              "distance": 1.0
+            }
+          }
+        },
+        "full_universe": {
+          "denominators": {
+            "n_total": 200,
+            "n_completed": 170,
+            "n_feasible_completed": 130,
+            "n_clear": 164,
+            "n_ambiguous": 36
+          },
+          "outcome_counts": {
+            "correct": 159,
+            "incorrect_feasible": 1,
+            "incorrect_clashing": 10,
+            "needs_review_or_clarification": 27,
+            "unsupported_input": 3,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": 0.795,
+            "top1_best_match_rate": 0.8,
+            "top1_feasibility_rate": 0.9411764705882353,
+            "mean_utility_regret": 0.0
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.9352941176470588,
+            "automation_coverage": 0.85,
+            "false_abstention_rate": 0.012195121951219513,
+            "safe_abstention_rate": 0.6944444444444444
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.815,
+            "intent_field_f1": {
+              "services": 0.9947089947089947,
+              "date": 0.9941176470588236,
+              "time": 1.0,
+              "order": 0.9672131147540983,
+              "budget": 1.0,
+              "distance": 1.0
+            },
+            "plan_binary_feasible_f1": 0.9739869934967483,
+            "plan_violation_macro_f1": 0.9991436120267254,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 0.9992095713721122,
+              "travel-buffer": 0.9973648767347895,
+              "budget": 1.0,
+              "distance": 1.0
+            }
+          }
+        },
+        "universe_truncated_matched": {
+          "denominators": {
+            "n_total": 0,
+            "n_completed": 0,
+            "n_feasible_completed": 0,
+            "n_clear": 0,
+            "n_ambiguous": 0
+          },
+          "outcome_counts": {
+            "correct": 0,
+            "incorrect_feasible": 0,
+            "incorrect_clashing": 0,
+            "needs_review_or_clarification": 0,
+            "unsupported_input": 0,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": null,
+            "top1_best_match_rate": null,
+            "top1_feasibility_rate": null,
+            "mean_utility_regret": null
+          },
+          "selective_risk": {
+            "selective_accuracy": null,
+            "automation_coverage": null,
+            "false_abstention_rate": null,
+            "safe_abstention_rate": null
+          },
+          "subtask_fidelity": null
+        },
+        "form_representable": {
+          "denominators": {
+            "n_total": 160,
+            "n_completed": 158,
+            "n_feasible_completed": 126,
+            "n_clear": 160,
+            "n_ambiguous": 0
+          },
+          "outcome_counts": {
+            "correct": 155,
+            "incorrect_feasible": 1,
+            "incorrect_clashing": 2,
+            "needs_review_or_clarification": 2,
+            "unsupported_input": 0,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": 0.96875,
+            "top1_best_match_rate": 0.975,
+            "top1_feasibility_rate": 0.9873417721518988,
+            "mean_utility_regret": 0.0
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.9810126582278481,
+            "automation_coverage": 0.9875,
+            "false_abstention_rate": 0.0125,
+            "safe_abstention_rate": null
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.96875,
+            "intent_field_f1": {
+              "services": 1.0,
+              "date": 0.9936708860759493,
+              "time": 1.0,
+              "order": 0.9672131147540983,
+              "budget": 1.0,
+              "distance": 1.0
+            },
+            "plan_binary_feasible_f1": 0.9730848861283644,
+            "plan_violation_macro_f1": 0.9991410670647742,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 0.9992072072072072,
+              "travel-buffer": 0.9973570610518897,
+              "budget": 1.0,
+              "distance": 1.0
+            }
+          }
+        },
+        "feasible_exists": {
+          "denominators": {
+            "n_total": 134,
+            "n_completed": 132,
+            "n_feasible_completed": 130,
+            "n_clear": 134,
+            "n_ambiguous": 0
+          },
+          "outcome_counts": {
+            "correct": 129,
+            "incorrect_feasible": 1,
+            "incorrect_clashing": 2,
+            "needs_review_or_clarification": 2,
+            "unsupported_input": 0,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": 0.9626865671641791,
+            "top1_best_match_rate": 0.9701492537313433,
+            "top1_feasibility_rate": 0.9848484848484849,
+            "mean_utility_regret": 0.0
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.9772727272727273,
+            "automation_coverage": 0.9850746268656716,
+            "false_abstention_rate": 0.014925373134328358,
+            "safe_abstention_rate": null
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.9626865671641791,
+            "intent_field_f1": {
+              "services": 1.0,
+              "date": 0.9924242424242424,
+              "time": 1.0,
+              "order": 0.9622641509433962,
+              "budget": 1.0,
+              "distance": 1.0
+            },
+            "plan_binary_feasible_f1": 0.9739869934967483,
+            "plan_violation_macro_f1": 0.999123628588844,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 0.9991922752138634,
+              "travel-buffer": 0.9973022391415125,
+              "budget": 1.0,
+              "distance": 1.0
+            }
+          }
+        },
+        "infeasible": {
+          "denominators": {
+            "n_total": 66,
+            "n_completed": 38,
+            "n_feasible_completed": 0,
+            "n_clear": 30,
+            "n_ambiguous": 36
+          },
+          "outcome_counts": {
+            "correct": 30,
+            "incorrect_feasible": 0,
+            "incorrect_clashing": 8,
+            "needs_review_or_clarification": 25,
+            "unsupported_input": 3,
+            "technical_failure": 0
+          },
+          "end_to_end": {
+            "solving_rate": 0.45454545454545453,
+            "top1_best_match_rate": 0.45454545454545453,
+            "top1_feasibility_rate": 0.7894736842105263,
+            "mean_utility_regret": null
+          },
+          "selective_risk": {
+            "selective_accuracy": 0.7894736842105263,
+            "automation_coverage": 0.5757575757575758,
+            "false_abstention_rate": 0.0,
+            "safe_abstention_rate": 0.6944444444444444
+          },
+          "subtask_fidelity": {
+            "intent_exact_match_rate": 0.5151515151515151,
+            "intent_field_f1": {
+              "services": 0.972972972972973,
+              "date": 1.0,
+              "time": 1.0,
+              "order": 1.0,
+              "budget": 1.0,
+              "distance": 1.0
+            },
+            "plan_binary_feasible_f1": null,
+            "plan_violation_macro_f1": 1.0,
+            "plan_violation_per_code_f1": {
+              "customer-overlap": 1.0,
+              "travel-buffer": 1.0,
+              "budget": 1.0,
+              "distance": 1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_comparisons": []
+}

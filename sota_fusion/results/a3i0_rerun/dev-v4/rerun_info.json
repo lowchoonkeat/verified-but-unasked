@@ -1,0 +1,19 @@
+{
+  "source": "<ROOT>\\code\\results\\devv4-a3i0-2026-12-22",
+  "source_predictions_sha256": "db3d79bb7167ce8189ffe327c1aedb8884cc39cc5b17631a4d97b966c173fa8a",
+  "removed_case_ids": [
+    "dev_S1_002",
+    "dev_S1_003",
+    "dev_S1_005",
+    "dev_S1_007",
+    "dev_S2_002",
+    "dev_S2_004",
+    "dev_S2_006",
+    "dev_S2_007",
+    "dev_S3_001",
+    "dev_S3_002",
+    "dev_S3_006",
+    "dev_S6_003"
+  ],
+  "timestamp_utc": "2026-12-23T00:16:14.351095+00:00"
+}

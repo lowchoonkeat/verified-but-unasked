@@ -1,0 +1,28 @@
+{
+  "source": "<ROOT>\\code\\results\\testv4-a3i0-2026-12-22",
+  "source_predictions_sha256": "4421d655777e39314bbb9558e28f448b9ad53ca4a8dd600f4d4b132a9f9794e4",
+  "removed_case_ids": [
+    "test_S1_013",
+    "test_S2_003",
+    "test_S2_006",
+    "test_S2_007",
+    "test_S2_008",
+    "test_S2_009",
+    "test_S2_010",
+    "test_S2_017",
+    "test_S2_038",
+    "test_S2_042",
+    "test_S3_001",
+    "test_S3_009",
+    "test_S3_010",
+    "test_S3_014",
+    "test_S3_015",
+    "test_S3_022",
+    "test_S3_025",
+    "test_S3_026",
+    "test_S3_027",
+    "test_S3_032",
+    "test_S6_014"
+  ],
+  "timestamp_utc": "2026-12-23T09:11:35.333026+00:00"
+}

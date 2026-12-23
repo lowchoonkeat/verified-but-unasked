@@ -1,0 +1,240 @@
+{
+  "mode": "llm_noreason",
+  "stopped": null,
+  "packs": {
+    "dev": {
+      "infeasible_completed_cases": 6,
+      "agree_all": {
+        "records": 6,
+        "pool_cap": 0,
+        "repairable": 6,
+        "success": 6,
+        "success_excluding_pool_cap": 6,
+        "repairable_excluding_pool_cap": 6,
+        "constraints_changed_count": {
+          "1": 5,
+          "3": 1
+        },
+        "changed_sets": {
+          "time_end": 4,
+          "budget": 1,
+          "time_start+time_end+distance": 1
+        },
+        "mean_cost_successful": 3.0571,
+        "skipped_unrepairable": 0,
+        "iterations_successful": [
+          1,
+          2,
+          2,
+          1,
+          1,
+          9
+        ],
+        "mean_excess_cost_over_best_repair": 1.0142,
+        "same_change_set_as_exact": 4,
+        "llm_calls_logical": 16,
+        "tokens": {
+          "prompt_tokens": 6043,
+          "output_tokens": 824,
+          "thinking_tokens": 0
+        }
+      },
+      "pinned": {
+        "records": 6,
+        "pool_cap": 0,
+        "repairable": 4,
+        "success": 4,
+        "success_excluding_pool_cap": 4,
+        "repairable_excluding_pool_cap": 4,
+        "constraints_changed_count": {
+          "1": 2,
+          "2": 2
+        },
+        "changed_sets": {
+          "time_end": 1,
+          "time_start": 1,
+          "time_start+order": 2
+        },
+        "mean_cost_successful": 1.875,
+        "skipped_unrepairable": 2,
+        "iterations_successful": [
+          1,
+          7,
+          7,
+          9
+        ],
+        "mean_excess_cost_over_best_repair": 0.5625,
+        "same_change_set_as_exact": 2,
+        "llm_calls_logical": 24,
+        "tokens": {
+          "prompt_tokens": 10048,
+          "output_tokens": 1326,
+          "thinking_tokens": 0
+        }
+      }
+    },
+    "test": {
+      "infeasible_completed_cases": 30,
+      "agree_all": {
+        "records": 30,
+        "pool_cap": 0,
+        "repairable": 30,
+        "success": 30,
+        "success_excluding_pool_cap": 30,
+        "repairable_excluding_pool_cap": 30,
+        "constraints_changed_count": {
+          "1": 16,
+          "2": 5,
+          "3": 9
+        },
+        "changed_sets": {
+          "time_end": 16,
+          "time_end+budget": 5,
+          "time_start+time_end+distance": 7,
+          "time_start+time_end+budget": 2
+        },
+        "mean_cost_successful": 3.3153,
+        "skipped_unrepairable": 0,
+        "iterations_successful": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          9,
+          2,
+          1,
+          1,
+          2,
+          4,
+          5,
+          2,
+          4,
+          10,
+          2,
+          6,
+          4,
+          1,
+          2,
+          4,
+          2,
+          4,
+          5,
+          4,
+          1,
+          1,
+          1,
+          2,
+          4
+        ],
+        "mean_excess_cost_over_best_repair": 1.8562,
+        "same_change_set_as_exact": 14,
+        "llm_calls_logical": 89,
+        "tokens": {
+          "prompt_tokens": 32074,
+          "output_tokens": 4851,
+          "thinking_tokens": 0
+        }
+      },
+      "pinned": {
+        "records": 30,
+        "pool_cap": 0,
+        "repairable": 16,
+        "success": 16,
+        "success_excluding_pool_cap": 16,
+        "repairable_excluding_pool_cap": 16,
+        "constraints_changed_count": {
+          "1": 9,
+          "2": 7
+        },
+        "changed_sets": {
+          "time_start": 7,
+          "time_start+order": 7,
+          "time_end": 2
+        },
+        "mean_cost_successful": 1.8073,
+        "skipped_unrepairable": 14,
+        "iterations_successful": [
+          6,
+          6,
+          2,
+          5,
+          5,
+          1,
+          5,
+          5,
+          6,
+          3,
+          2,
+          8,
+          2,
+          4,
+          6,
+          4
+        ],
+        "mean_excess_cost_over_best_repair": 0.4844,
+        "same_change_set_as_exact": 9,
+        "llm_calls_logical": 70,
+        "tokens": {
+          "prompt_tokens": 26286,
+          "output_tokens": 3958,
+          "thinking_tokens": 0
+        }
+      }
+    },
+    "real": {
+      "infeasible_completed_cases": 2,
+      "agree_all": {
+        "records": 2,
+        "pool_cap": 2,
+        "repairable": 2,
+        "success": 2,
+        "success_excluding_pool_cap": 0,
+        "repairable_excluding_pool_cap": 0,
+        "constraints_changed_count": {
+          "0": 2
+        },
+        "changed_sets": {
+          "none": 2
+        },
+        "mean_cost_successful": null,
+        "skipped_unrepairable": 0,
+        "iterations_successful": [],
+        "mean_excess_cost_over_best_repair": null,
+        "same_change_set_as_exact": 0,
+        "llm_calls_logical": 0,
+        "tokens": {
+          "prompt_tokens": 0,
+          "output_tokens": 0,
+          "thinking_tokens": 0
+        }
+      },
+      "pinned": {
+        "records": 2,
+        "pool_cap": 2,
+        "repairable": 2,
+        "success": 2,
+        "success_excluding_pool_cap": 0,
+        "repairable_excluding_pool_cap": 0,
+        "constraints_changed_count": {
+          "0": 2
+        },
+        "changed_sets": {
+          "none": 2
+        },
+        "mean_cost_successful": null,
+        "skipped_unrepairable": 0,
+        "iterations_successful": [],
+        "mean_excess_cost_over_best_repair": null,
+        "same_change_set_as_exact": 0,
+        "llm_calls_logical": 0,
+        "tokens": {
+          "prompt_tokens": 0,
+          "output_tokens": 0,
+          "thinking_tokens": 0
+        }
+      }
+    }
+  },
+  "api_calls_journalled_ok": 178
+}

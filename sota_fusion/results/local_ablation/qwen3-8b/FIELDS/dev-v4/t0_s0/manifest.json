@@ -1,0 +1,55 @@
+{
+  "model": "qwen3-8b",
+  "model_file": "Qwen3-8B-Q4_K_M.gguf",
+  "quantization": "Q4_K_M",
+  "gguf_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+  "llama_cpp_build": "b13605-2cd6e67b0",
+  "server": {
+    "cmd": [
+      "<ROOT>\\local_models\\llama\\llama-server.exe",
+      "-m",
+      "<ROOT>\\local_models\\gguf\\Qwen3-8B-Q4_K_M.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8077",
+      "-ngl",
+      "999",
+      "--parallel",
+      "4",
+      "-c",
+      "16384",
+      "--jinja"
+    ],
+    "slots": 4,
+    "ctx_per_slot": 4096,
+    "n_ctx_per_slot": 4096
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "seed": 0,
+    "max_tokens": 2048,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "cache_prompt": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "workers": 4,
+  "condition": "FIELDS",
+  "adapter_config_id": "abl-fields-v1",
+  "pack": "dev-v4",
+  "split": "dev",
+  "n_cases": 40,
+  "pack_sha256": "01b25dcbe59bbb2bfe2a0122ba183f2af035c16f2e233b6c9d265ed820144b17",
+  "system_sha256": "f141e416f25ab8d315e9a2d88e50f02305a7906b2157f81e83fd8c0d464e747c",
+  "schema_sha256": "be20d9d20ec454007e329effefe3b1a8dee7f8964983392bf3fdbe8bbb02f61b",
+  "schema_sent_sha256": "0db6cd853356e2bd2063fdb106cda6509382579ae5ea70c22c8c8964735d0a25",
+  "plan_sha256": "83cb3ad38a7327c42b47701e813e70d300cde71169a1135b3b7d268109d7ab89",
+  "created_utc": "2026-12-22T18:11:23.410051+00:00",
+  "plan": "ABLATION_PLAN.md",
+  "system": "Translate a customer's booking request into constraints for a solver. Use only what the request states; put null for anything not stated. services: the requested services, mapped to Hair, Nail, Facial, Badminton, Gym, Swimming. date: the one requested day as YYYY-MM-DD, resolved against the scenario clock. time_start and time_end: the earliest start and latest end of the whole visit, 24-hour HH:MM; give only the side that is stated, and null for vague wording without a clock time or a definite part of the day. order: the services in visit sequence, only if the request states a sequence (a plain list joined by 'and' is not an order). budget: the total limit in RM. distance: the limit in km from central Kuala Lumpur."
+}

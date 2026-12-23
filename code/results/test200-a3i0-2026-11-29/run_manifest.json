@@ -1,0 +1,53 @@
+{
+  "timestamp_utc": "2026-11-29T14:48:25.577160+00:00",
+  "dataset": "option-a-pack-v3",
+  "split": "held_out",
+  "cases_path": "<ROOT>\\data\\option_a\\pack\\option-a-pack-v3\\test_200_pack.json",
+  "n_cases": 200,
+  "allowed_gold_statuses": [
+    "approved",
+    "gold"
+  ],
+  "violation_codes": [
+    "customer-overlap",
+    "travel-buffer",
+    "budget",
+    "distance"
+  ],
+  "travel_matrix": {
+    "path": "<ROOT>\\data\\travel_matrix\\tomtom_matrix.json",
+    "sha256": "63a8a4f0b89f44c01b5770556cfd606dd35ede42bca1e6f7ec98759463733875",
+    "profile": "tomtom-v1-car-no-traffic-v1",
+    "snapshot_version": "booking-benchmark-v3",
+    "pairs": 1560
+  },
+  "a3i0_default_config": {
+    "config_id": "a3i-1-tomtom-4code-35fl",
+    "config_hash": "c0be4eab817d405d04f5c67e4fbcbc1391747437b8f6a532c758f53ddc291c73",
+    "model": "gemini-3.5-flash-lite",
+    "temperature": 0.0,
+    "max_output_tokens": 65536,
+    "thinking_level": "MEDIUM",
+    "deadline_seconds": 375,
+    "max_attempts": 2,
+    "max_transport_retries": 4,
+    "transport_retry_base_delay_seconds": 2.0,
+    "transport_retry_max_delay_seconds": 30.0,
+    "input_token_budget": 8000,
+    "reserved_fit_output_tokens": 600,
+    "prompt_overhead_allowance": 1463,
+    "violation_codes": [
+      "customer-overlap",
+      "travel-buffer",
+      "budget",
+      "distance"
+    ]
+  },
+  "adapters": [
+    {
+      "condition": "A3I-0",
+      "config_id": "a3i-1-tomtom-4code-35fl",
+      "config_hash": "1b5826a51cec82e6793cec4a2dc4e588d1532d9fd06414463c6876c2678f7c94"
+    }
+  ]
+}

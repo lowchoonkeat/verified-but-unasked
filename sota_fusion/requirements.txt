@@ -1,0 +1,13 @@
+# Python 3.14. Versions pinned to the environment the benchmark was built and scored with.
+google-genai==2.18.1
+numpy==2.5.2
+ortools==9.15.6755
+python-dotenv==1.2.3
+scipy==1.18.0
+pytest==9.2.0
+# EasyBook demo API (server/); httpx is for its tests
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+httpx==0.28.1
+z3-solver==5.5.0.0

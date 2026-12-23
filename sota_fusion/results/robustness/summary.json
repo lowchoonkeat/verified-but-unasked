@@ -1,0 +1,1591 @@
+{
+  "exploratory": true,
+  "note": "All analyses here were chosen after the results had been seen.",
+  "respondent_clustering": {
+    "respondents": 28,
+    "requests": 55,
+    "requests_per_respondent": {
+      "2": 27,
+      "1": 1
+    },
+    "comparisons": [
+      {
+        "comparison": "Hybrid vs Formalizer",
+        "measure": "correct",
+        "n": 30,
+        "first": 21,
+        "second": 27,
+        "b": 1,
+        "c": 7,
+        "p_mcnemar": 0.0703125,
+        "respondents": 21,
+        "respondents_nonzero": 8,
+        "p_sign_flip_by_respondent": 0.0703125
+      },
+      {
+        "comparison": "Hybrid vs Formalizer",
+        "measure": "false_stops",
+        "n": 30,
+        "first": 4,
+        "second": 0,
+        "b": 4,
+        "c": 0,
+        "p_mcnemar": 0.125,
+        "respondents": 21,
+        "respondents_nonzero": 4,
+        "p_sign_flip_by_respondent": 0.125
+      },
+      {
+        "comparison": "Hybrid vs Formalizer",
+        "measure": "correct_stops",
+        "n": 25,
+        "first": 17,
+        "second": 3,
+        "b": 14,
+        "c": 0,
+        "p_mcnemar": 0.0001220703125,
+        "respondents": 19,
+        "respondents_nonzero": 12,
+        "p_sign_flip_by_respondent": 0.00048828125
+      },
+      {
+        "comparison": "Formalizer+Stop vs Formalizer",
+        "measure": "correct",
+        "n": 30,
+        "first": 19,
+        "second": 27,
+        "b": 0,
+        "c": 8,
+        "p_mcnemar": 0.0078125,
+        "respondents": 21,
+        "respondents_nonzero": 8,
+        "p_sign_flip_by_respondent": 0.0078125
+      },
+      {
+        "comparison": "Formalizer+Stop vs Formalizer",
+        "measure": "false_stops",
+        "n": 30,
+        "first": 9,
+        "second": 0,
+        "b": 9,
+        "c": 0,
+        "p_mcnemar": 0.00390625,
+        "respondents": 21,
+        "respondents_nonzero": 9,
+        "p_sign_flip_by_respondent": 0.00390625
+      },
+      {
+        "comparison": "Formalizer+Stop vs Formalizer",
+        "measure": "correct_stops",
+        "n": 25,
+        "first": 20,
+        "second": 3,
+        "b": 17,
+        "c": 0,
+        "p_mcnemar": 1.52587890625e-05,
+        "respondents": 19,
+        "respondents_nonzero": 15,
+        "p_sign_flip_by_respondent": 6.103515625e-05
+      },
+      {
+        "comparison": "Formalizer+Stop vs Hybrid",
+        "measure": "correct",
+        "n": 30,
+        "first": 19,
+        "second": 21,
+        "b": 2,
+        "c": 4,
+        "p_mcnemar": 0.6875,
+        "respondents": 21,
+        "respondents_nonzero": 6,
+        "p_sign_flip_by_respondent": 0.6875
+      },
+      {
+        "comparison": "Formalizer+Stop vs Hybrid",
+        "measure": "false_stops",
+        "n": 30,
+        "first": 9,
+        "second": 4,
+        "b": 5,
+        "c": 0,
+        "p_mcnemar": 0.0625,
+        "respondents": 21,
+        "respondents_nonzero": 5,
+        "p_sign_flip_by_respondent": 0.0625
+      },
+      {
+        "comparison": "Formalizer+Stop vs Hybrid",
+        "measure": "correct_stops",
+        "n": 25,
+        "first": 20,
+        "second": 17,
+        "b": 5,
+        "c": 2,
+        "p_mcnemar": 0.453125,
+        "respondents": 19,
+        "respondents_nonzero": 7,
+        "p_sign_flip_by_respondent": 0.453125
+      },
+      {
+        "comparison": "qwen3-8b: F+S vs F",
+        "measure": "correct",
+        "n": 30,
+        "first": 5,
+        "second": 8,
+        "b": 1,
+        "c": 4,
+        "p_mcnemar": 0.375,
+        "respondents": 21,
+        "respondents_nonzero": 4,
+        "p_sign_flip_by_respondent": 0.5
+      },
+      {
+        "comparison": "qwen3-8b: F+S vs F",
+        "measure": "false_stops",
+        "n": 30,
+        "first": 7,
+        "second": 0,
+        "b": 7,
+        "c": 0,
+        "p_mcnemar": 0.015625,
+        "respondents": 21,
+        "respondents_nonzero": 6,
+        "p_sign_flip_by_respondent": 0.03125
+      },
+      {
+        "comparison": "qwen3-8b: F+S vs F",
+        "measure": "correct_stops",
+        "n": 25,
+        "first": 12,
+        "second": 5,
+        "b": 8,
+        "c": 1,
+        "p_mcnemar": 0.0390625,
+        "respondents": 19,
+        "respondents_nonzero": 9,
+        "p_sign_flip_by_respondent": 0.0390625
+      },
+      {
+        "comparison": "mistral-nemo-12b: F+S vs F",
+        "measure": "correct",
+        "n": 30,
+        "first": 0,
+        "second": 12,
+        "b": 0,
+        "c": 12,
+        "p_mcnemar": 0.00048828125,
+        "respondents": 21,
+        "respondents_nonzero": 10,
+        "p_sign_flip_by_respondent": 0.001953125
+      },
+      {
+        "comparison": "mistral-nemo-12b: F+S vs F",
+        "measure": "false_stops",
+        "n": 30,
+        "first": 28,
+        "second": 0,
+        "b": 28,
+        "c": 0,
+        "p_mcnemar": 7.450580596923828e-09,
+        "respondents": 21,
+        "respondents_nonzero": 20,
+        "p_sign_flip_by_respondent": 1.9073486328125e-06
+      },
+      {
+        "comparison": "mistral-nemo-12b: F+S vs F",
+        "measure": "correct_stops",
+        "n": 25,
+        "first": 23,
+        "second": 0,
+        "b": 23,
+        "c": 0,
+        "p_mcnemar": 2.384185791015625e-07,
+        "respondents": 19,
+        "respondents_nonzero": 17,
+        "p_sign_flip_by_respondent": 1.52587890625e-05
+      }
+    ]
+  },
+  "label_sensitivity": {
+    "all_cases": {
+      "dropped": [],
+      "counts": [
+        {
+          "system": "Hybrid",
+          "correct": 21,
+          "n_correct": 30,
+          "false_stops": 4,
+          "n_false_stops": 30,
+          "correct_stops": 17,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "Formalizer",
+          "correct": 27,
+          "n_correct": 30,
+          "false_stops": 0,
+          "n_false_stops": 30,
+          "correct_stops": 3,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "Formalizer+Stop",
+          "correct": 19,
+          "n_correct": 30,
+          "false_stops": 9,
+          "n_false_stops": 30,
+          "correct_stops": 20,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "qwen3-8b F",
+          "correct": 8,
+          "n_correct": 30,
+          "false_stops": 0,
+          "n_false_stops": 30,
+          "correct_stops": 5,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "qwen3-8b F+S",
+          "correct": 5,
+          "n_correct": 30,
+          "false_stops": 7,
+          "n_false_stops": 30,
+          "correct_stops": 12,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "mistral-nemo-12b F",
+          "correct": 12,
+          "n_correct": 30,
+          "false_stops": 0,
+          "n_false_stops": 30,
+          "correct_stops": 0,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "mistral-nemo-12b F+S",
+          "correct": 0,
+          "n_correct": 30,
+          "false_stops": 28,
+          "n_false_stops": 30,
+          "correct_stops": 23,
+          "n_correct_stops": 25
+        }
+      ],
+      "comparisons": [
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "correct",
+          "n": 30,
+          "first": 21,
+          "second": 27,
+          "b": 1,
+          "c": 7,
+          "p_mcnemar": 0.0703125,
+          "respondents": 21,
+          "respondents_nonzero": 8,
+          "p_sign_flip_by_respondent": 0.0703125
+        },
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "false_stops",
+          "n": 30,
+          "first": 4,
+          "second": 0,
+          "b": 4,
+          "c": 0,
+          "p_mcnemar": 0.125,
+          "respondents": 21,
+          "respondents_nonzero": 4,
+          "p_sign_flip_by_respondent": 0.125
+        },
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "correct_stops",
+          "n": 25,
+          "first": 17,
+          "second": 3,
+          "b": 14,
+          "c": 0,
+          "p_mcnemar": 0.0001220703125,
+          "respondents": 19,
+          "respondents_nonzero": 12,
+          "p_sign_flip_by_respondent": 0.00048828125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "correct",
+          "n": 30,
+          "first": 19,
+          "second": 27,
+          "b": 0,
+          "c": 8,
+          "p_mcnemar": 0.0078125,
+          "respondents": 21,
+          "respondents_nonzero": 8,
+          "p_sign_flip_by_respondent": 0.0078125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "false_stops",
+          "n": 30,
+          "first": 9,
+          "second": 0,
+          "b": 9,
+          "c": 0,
+          "p_mcnemar": 0.00390625,
+          "respondents": 21,
+          "respondents_nonzero": 9,
+          "p_sign_flip_by_respondent": 0.00390625
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "correct_stops",
+          "n": 25,
+          "first": 20,
+          "second": 3,
+          "b": 17,
+          "c": 0,
+          "p_mcnemar": 1.52587890625e-05,
+          "respondents": 19,
+          "respondents_nonzero": 15,
+          "p_sign_flip_by_respondent": 6.103515625e-05
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "correct",
+          "n": 30,
+          "first": 19,
+          "second": 21,
+          "b": 2,
+          "c": 4,
+          "p_mcnemar": 0.6875,
+          "respondents": 21,
+          "respondents_nonzero": 6,
+          "p_sign_flip_by_respondent": 0.6875
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "false_stops",
+          "n": 30,
+          "first": 9,
+          "second": 4,
+          "b": 5,
+          "c": 0,
+          "p_mcnemar": 0.0625,
+          "respondents": 21,
+          "respondents_nonzero": 5,
+          "p_sign_flip_by_respondent": 0.0625
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "correct_stops",
+          "n": 25,
+          "first": 20,
+          "second": 17,
+          "b": 5,
+          "c": 2,
+          "p_mcnemar": 0.453125,
+          "respondents": 19,
+          "respondents_nonzero": 7,
+          "p_sign_flip_by_respondent": 0.453125
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "correct",
+          "n": 30,
+          "first": 5,
+          "second": 8,
+          "b": 1,
+          "c": 4,
+          "p_mcnemar": 0.375,
+          "respondents": 21,
+          "respondents_nonzero": 4,
+          "p_sign_flip_by_respondent": 0.5
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "false_stops",
+          "n": 30,
+          "first": 7,
+          "second": 0,
+          "b": 7,
+          "c": 0,
+          "p_mcnemar": 0.015625,
+          "respondents": 21,
+          "respondents_nonzero": 6,
+          "p_sign_flip_by_respondent": 0.03125
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "correct_stops",
+          "n": 25,
+          "first": 12,
+          "second": 5,
+          "b": 8,
+          "c": 1,
+          "p_mcnemar": 0.0390625,
+          "respondents": 19,
+          "respondents_nonzero": 9,
+          "p_sign_flip_by_respondent": 0.0390625
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "correct",
+          "n": 30,
+          "first": 0,
+          "second": 12,
+          "b": 0,
+          "c": 12,
+          "p_mcnemar": 0.00048828125,
+          "respondents": 21,
+          "respondents_nonzero": 10,
+          "p_sign_flip_by_respondent": 0.001953125
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "false_stops",
+          "n": 30,
+          "first": 28,
+          "second": 0,
+          "b": 28,
+          "c": 0,
+          "p_mcnemar": 7.450580596923828e-09,
+          "respondents": 21,
+          "respondents_nonzero": 20,
+          "p_sign_flip_by_respondent": 1.9073486328125e-06
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "correct_stops",
+          "n": 25,
+          "first": 23,
+          "second": 0,
+          "b": 23,
+          "c": 0,
+          "p_mcnemar": 2.384185791015625e-07,
+          "respondents": 19,
+          "respondents_nonzero": 17,
+          "p_sign_flip_by_respondent": 1.52587890625e-05
+        }
+      ]
+    },
+    "without_one_or_undecided_service": {
+      "dropped": [],
+      "dropped_real_count": 8,
+      "counts": [
+        {
+          "system": "Hybrid",
+          "correct": 21,
+          "n_correct": 30,
+          "false_stops": 4,
+          "n_false_stops": 30,
+          "correct_stops": 14,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "Formalizer",
+          "correct": 27,
+          "n_correct": 30,
+          "false_stops": 0,
+          "n_false_stops": 30,
+          "correct_stops": 2,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "Formalizer+Stop",
+          "correct": 19,
+          "n_correct": 30,
+          "false_stops": 9,
+          "n_false_stops": 30,
+          "correct_stops": 15,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "qwen3-8b F",
+          "correct": 8,
+          "n_correct": 30,
+          "false_stops": 0,
+          "n_false_stops": 30,
+          "correct_stops": 0,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "qwen3-8b F+S",
+          "correct": 5,
+          "n_correct": 30,
+          "false_stops": 7,
+          "n_false_stops": 30,
+          "correct_stops": 7,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "mistral-nemo-12b F",
+          "correct": 12,
+          "n_correct": 30,
+          "false_stops": 0,
+          "n_false_stops": 30,
+          "correct_stops": 0,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "mistral-nemo-12b F+S",
+          "correct": 0,
+          "n_correct": 30,
+          "false_stops": 28,
+          "n_false_stops": 30,
+          "correct_stops": 15,
+          "n_correct_stops": 17
+        }
+      ],
+      "comparisons": [
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "correct",
+          "n": 30,
+          "first": 21,
+          "second": 27,
+          "b": 1,
+          "c": 7,
+          "p_mcnemar": 0.0703125,
+          "respondents": 21,
+          "respondents_nonzero": 8,
+          "p_sign_flip_by_respondent": 0.0703125
+        },
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "false_stops",
+          "n": 30,
+          "first": 4,
+          "second": 0,
+          "b": 4,
+          "c": 0,
+          "p_mcnemar": 0.125,
+          "respondents": 21,
+          "respondents_nonzero": 4,
+          "p_sign_flip_by_respondent": 0.125
+        },
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "correct_stops",
+          "n": 17,
+          "first": 14,
+          "second": 2,
+          "b": 12,
+          "c": 0,
+          "p_mcnemar": 0.00048828125,
+          "respondents": 15,
+          "respondents_nonzero": 10,
+          "p_sign_flip_by_respondent": 0.001953125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "correct",
+          "n": 30,
+          "first": 19,
+          "second": 27,
+          "b": 0,
+          "c": 8,
+          "p_mcnemar": 0.0078125,
+          "respondents": 21,
+          "respondents_nonzero": 8,
+          "p_sign_flip_by_respondent": 0.0078125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "false_stops",
+          "n": 30,
+          "first": 9,
+          "second": 0,
+          "b": 9,
+          "c": 0,
+          "p_mcnemar": 0.00390625,
+          "respondents": 21,
+          "respondents_nonzero": 9,
+          "p_sign_flip_by_respondent": 0.00390625
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "correct_stops",
+          "n": 17,
+          "first": 15,
+          "second": 2,
+          "b": 13,
+          "c": 0,
+          "p_mcnemar": 0.000244140625,
+          "respondents": 15,
+          "respondents_nonzero": 12,
+          "p_sign_flip_by_respondent": 0.00048828125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "correct",
+          "n": 30,
+          "first": 19,
+          "second": 21,
+          "b": 2,
+          "c": 4,
+          "p_mcnemar": 0.6875,
+          "respondents": 21,
+          "respondents_nonzero": 6,
+          "p_sign_flip_by_respondent": 0.6875
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "false_stops",
+          "n": 30,
+          "first": 9,
+          "second": 4,
+          "b": 5,
+          "c": 0,
+          "p_mcnemar": 0.0625,
+          "respondents": 21,
+          "respondents_nonzero": 5,
+          "p_sign_flip_by_respondent": 0.0625
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "correct_stops",
+          "n": 17,
+          "first": 15,
+          "second": 14,
+          "b": 3,
+          "c": 2,
+          "p_mcnemar": 1.0,
+          "respondents": 15,
+          "respondents_nonzero": 5,
+          "p_sign_flip_by_respondent": 1.0
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "correct",
+          "n": 30,
+          "first": 5,
+          "second": 8,
+          "b": 1,
+          "c": 4,
+          "p_mcnemar": 0.375,
+          "respondents": 21,
+          "respondents_nonzero": 4,
+          "p_sign_flip_by_respondent": 0.5
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "false_stops",
+          "n": 30,
+          "first": 7,
+          "second": 0,
+          "b": 7,
+          "c": 0,
+          "p_mcnemar": 0.015625,
+          "respondents": 21,
+          "respondents_nonzero": 6,
+          "p_sign_flip_by_respondent": 0.03125
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "correct_stops",
+          "n": 17,
+          "first": 7,
+          "second": 0,
+          "b": 7,
+          "c": 0,
+          "p_mcnemar": 0.015625,
+          "respondents": 15,
+          "respondents_nonzero": 7,
+          "p_sign_flip_by_respondent": 0.015625
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "correct",
+          "n": 30,
+          "first": 0,
+          "second": 12,
+          "b": 0,
+          "c": 12,
+          "p_mcnemar": 0.00048828125,
+          "respondents": 21,
+          "respondents_nonzero": 10,
+          "p_sign_flip_by_respondent": 0.001953125
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "false_stops",
+          "n": 30,
+          "first": 28,
+          "second": 0,
+          "b": 28,
+          "c": 0,
+          "p_mcnemar": 7.450580596923828e-09,
+          "respondents": 21,
+          "respondents_nonzero": 20,
+          "p_sign_flip_by_respondent": 1.9073486328125e-06
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "correct_stops",
+          "n": 17,
+          "first": 15,
+          "second": 0,
+          "b": 15,
+          "c": 0,
+          "p_mcnemar": 6.103515625e-05,
+          "respondents": 15,
+          "respondents_nonzero": 13,
+          "p_sign_flip_by_respondent": 0.000244140625
+        }
+      ]
+    },
+    "without_two_person_request": {
+      "dropped": [],
+      "dropped_real_count": 1,
+      "counts": [
+        {
+          "system": "Hybrid",
+          "correct": 20,
+          "n_correct": 29,
+          "false_stops": 4,
+          "n_false_stops": 29,
+          "correct_stops": 17,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "Formalizer",
+          "correct": 26,
+          "n_correct": 29,
+          "false_stops": 0,
+          "n_false_stops": 29,
+          "correct_stops": 3,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "Formalizer+Stop",
+          "correct": 19,
+          "n_correct": 29,
+          "false_stops": 8,
+          "n_false_stops": 29,
+          "correct_stops": 20,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "qwen3-8b F",
+          "correct": 8,
+          "n_correct": 29,
+          "false_stops": 0,
+          "n_false_stops": 29,
+          "correct_stops": 5,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "qwen3-8b F+S",
+          "correct": 5,
+          "n_correct": 29,
+          "false_stops": 6,
+          "n_false_stops": 29,
+          "correct_stops": 12,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "mistral-nemo-12b F",
+          "correct": 12,
+          "n_correct": 29,
+          "false_stops": 0,
+          "n_false_stops": 29,
+          "correct_stops": 0,
+          "n_correct_stops": 25
+        },
+        {
+          "system": "mistral-nemo-12b F+S",
+          "correct": 0,
+          "n_correct": 29,
+          "false_stops": 27,
+          "n_false_stops": 29,
+          "correct_stops": 23,
+          "n_correct_stops": 25
+        }
+      ],
+      "comparisons": [
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "correct",
+          "n": 29,
+          "first": 20,
+          "second": 26,
+          "b": 1,
+          "c": 7,
+          "p_mcnemar": 0.0703125,
+          "respondents": 20,
+          "respondents_nonzero": 8,
+          "p_sign_flip_by_respondent": 0.0703125
+        },
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "false_stops",
+          "n": 29,
+          "first": 4,
+          "second": 0,
+          "b": 4,
+          "c": 0,
+          "p_mcnemar": 0.125,
+          "respondents": 20,
+          "respondents_nonzero": 4,
+          "p_sign_flip_by_respondent": 0.125
+        },
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "correct_stops",
+          "n": 25,
+          "first": 17,
+          "second": 3,
+          "b": 14,
+          "c": 0,
+          "p_mcnemar": 0.0001220703125,
+          "respondents": 19,
+          "respondents_nonzero": 12,
+          "p_sign_flip_by_respondent": 0.00048828125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "correct",
+          "n": 29,
+          "first": 19,
+          "second": 26,
+          "b": 0,
+          "c": 7,
+          "p_mcnemar": 0.015625,
+          "respondents": 20,
+          "respondents_nonzero": 7,
+          "p_sign_flip_by_respondent": 0.015625
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "false_stops",
+          "n": 29,
+          "first": 8,
+          "second": 0,
+          "b": 8,
+          "c": 0,
+          "p_mcnemar": 0.0078125,
+          "respondents": 20,
+          "respondents_nonzero": 8,
+          "p_sign_flip_by_respondent": 0.0078125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "correct_stops",
+          "n": 25,
+          "first": 20,
+          "second": 3,
+          "b": 17,
+          "c": 0,
+          "p_mcnemar": 1.52587890625e-05,
+          "respondents": 19,
+          "respondents_nonzero": 15,
+          "p_sign_flip_by_respondent": 6.103515625e-05
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "correct",
+          "n": 29,
+          "first": 19,
+          "second": 20,
+          "b": 2,
+          "c": 3,
+          "p_mcnemar": 1.0,
+          "respondents": 20,
+          "respondents_nonzero": 5,
+          "p_sign_flip_by_respondent": 1.0
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "false_stops",
+          "n": 29,
+          "first": 8,
+          "second": 4,
+          "b": 4,
+          "c": 0,
+          "p_mcnemar": 0.125,
+          "respondents": 20,
+          "respondents_nonzero": 4,
+          "p_sign_flip_by_respondent": 0.125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "correct_stops",
+          "n": 25,
+          "first": 20,
+          "second": 17,
+          "b": 5,
+          "c": 2,
+          "p_mcnemar": 0.453125,
+          "respondents": 19,
+          "respondents_nonzero": 7,
+          "p_sign_flip_by_respondent": 0.453125
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "correct",
+          "n": 29,
+          "first": 5,
+          "second": 8,
+          "b": 1,
+          "c": 4,
+          "p_mcnemar": 0.375,
+          "respondents": 20,
+          "respondents_nonzero": 4,
+          "p_sign_flip_by_respondent": 0.5
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "false_stops",
+          "n": 29,
+          "first": 6,
+          "second": 0,
+          "b": 6,
+          "c": 0,
+          "p_mcnemar": 0.03125,
+          "respondents": 20,
+          "respondents_nonzero": 5,
+          "p_sign_flip_by_respondent": 0.0625
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "correct_stops",
+          "n": 25,
+          "first": 12,
+          "second": 5,
+          "b": 8,
+          "c": 1,
+          "p_mcnemar": 0.0390625,
+          "respondents": 19,
+          "respondents_nonzero": 9,
+          "p_sign_flip_by_respondent": 0.0390625
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "correct",
+          "n": 29,
+          "first": 0,
+          "second": 12,
+          "b": 0,
+          "c": 12,
+          "p_mcnemar": 0.00048828125,
+          "respondents": 20,
+          "respondents_nonzero": 10,
+          "p_sign_flip_by_respondent": 0.001953125
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "false_stops",
+          "n": 29,
+          "first": 27,
+          "second": 0,
+          "b": 27,
+          "c": 0,
+          "p_mcnemar": 1.4901161193847656e-08,
+          "respondents": 20,
+          "respondents_nonzero": 19,
+          "p_sign_flip_by_respondent": 3.814697265625e-06
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "correct_stops",
+          "n": 25,
+          "first": 23,
+          "second": 0,
+          "b": 23,
+          "c": 0,
+          "p_mcnemar": 2.384185791015625e-07,
+          "respondents": 19,
+          "respondents_nonzero": 17,
+          "p_sign_flip_by_respondent": 1.52587890625e-05
+        }
+      ]
+    },
+    "without_both": {
+      "dropped": [],
+      "dropped_real_count": 9,
+      "counts": [
+        {
+          "system": "Hybrid",
+          "correct": 20,
+          "n_correct": 29,
+          "false_stops": 4,
+          "n_false_stops": 29,
+          "correct_stops": 14,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "Formalizer",
+          "correct": 26,
+          "n_correct": 29,
+          "false_stops": 0,
+          "n_false_stops": 29,
+          "correct_stops": 2,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "Formalizer+Stop",
+          "correct": 19,
+          "n_correct": 29,
+          "false_stops": 8,
+          "n_false_stops": 29,
+          "correct_stops": 15,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "qwen3-8b F",
+          "correct": 8,
+          "n_correct": 29,
+          "false_stops": 0,
+          "n_false_stops": 29,
+          "correct_stops": 0,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "qwen3-8b F+S",
+          "correct": 5,
+          "n_correct": 29,
+          "false_stops": 6,
+          "n_false_stops": 29,
+          "correct_stops": 7,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "mistral-nemo-12b F",
+          "correct": 12,
+          "n_correct": 29,
+          "false_stops": 0,
+          "n_false_stops": 29,
+          "correct_stops": 0,
+          "n_correct_stops": 17
+        },
+        {
+          "system": "mistral-nemo-12b F+S",
+          "correct": 0,
+          "n_correct": 29,
+          "false_stops": 27,
+          "n_false_stops": 29,
+          "correct_stops": 15,
+          "n_correct_stops": 17
+        }
+      ],
+      "comparisons": [
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "correct",
+          "n": 29,
+          "first": 20,
+          "second": 26,
+          "b": 1,
+          "c": 7,
+          "p_mcnemar": 0.0703125,
+          "respondents": 20,
+          "respondents_nonzero": 8,
+          "p_sign_flip_by_respondent": 0.0703125
+        },
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "false_stops",
+          "n": 29,
+          "first": 4,
+          "second": 0,
+          "b": 4,
+          "c": 0,
+          "p_mcnemar": 0.125,
+          "respondents": 20,
+          "respondents_nonzero": 4,
+          "p_sign_flip_by_respondent": 0.125
+        },
+        {
+          "comparison": "Hybrid vs Formalizer",
+          "measure": "correct_stops",
+          "n": 17,
+          "first": 14,
+          "second": 2,
+          "b": 12,
+          "c": 0,
+          "p_mcnemar": 0.00048828125,
+          "respondents": 15,
+          "respondents_nonzero": 10,
+          "p_sign_flip_by_respondent": 0.001953125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "correct",
+          "n": 29,
+          "first": 19,
+          "second": 26,
+          "b": 0,
+          "c": 7,
+          "p_mcnemar": 0.015625,
+          "respondents": 20,
+          "respondents_nonzero": 7,
+          "p_sign_flip_by_respondent": 0.015625
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "false_stops",
+          "n": 29,
+          "first": 8,
+          "second": 0,
+          "b": 8,
+          "c": 0,
+          "p_mcnemar": 0.0078125,
+          "respondents": 20,
+          "respondents_nonzero": 8,
+          "p_sign_flip_by_respondent": 0.0078125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Formalizer",
+          "measure": "correct_stops",
+          "n": 17,
+          "first": 15,
+          "second": 2,
+          "b": 13,
+          "c": 0,
+          "p_mcnemar": 0.000244140625,
+          "respondents": 15,
+          "respondents_nonzero": 12,
+          "p_sign_flip_by_respondent": 0.00048828125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "correct",
+          "n": 29,
+          "first": 19,
+          "second": 20,
+          "b": 2,
+          "c": 3,
+          "p_mcnemar": 1.0,
+          "respondents": 20,
+          "respondents_nonzero": 5,
+          "p_sign_flip_by_respondent": 1.0
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "false_stops",
+          "n": 29,
+          "first": 8,
+          "second": 4,
+          "b": 4,
+          "c": 0,
+          "p_mcnemar": 0.125,
+          "respondents": 20,
+          "respondents_nonzero": 4,
+          "p_sign_flip_by_respondent": 0.125
+        },
+        {
+          "comparison": "Formalizer+Stop vs Hybrid",
+          "measure": "correct_stops",
+          "n": 17,
+          "first": 15,
+          "second": 14,
+          "b": 3,
+          "c": 2,
+          "p_mcnemar": 1.0,
+          "respondents": 15,
+          "respondents_nonzero": 5,
+          "p_sign_flip_by_respondent": 1.0
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "correct",
+          "n": 29,
+          "first": 5,
+          "second": 8,
+          "b": 1,
+          "c": 4,
+          "p_mcnemar": 0.375,
+          "respondents": 20,
+          "respondents_nonzero": 4,
+          "p_sign_flip_by_respondent": 0.5
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "false_stops",
+          "n": 29,
+          "first": 6,
+          "second": 0,
+          "b": 6,
+          "c": 0,
+          "p_mcnemar": 0.03125,
+          "respondents": 20,
+          "respondents_nonzero": 5,
+          "p_sign_flip_by_respondent": 0.0625
+        },
+        {
+          "comparison": "qwen3-8b: F+S vs F",
+          "measure": "correct_stops",
+          "n": 17,
+          "first": 7,
+          "second": 0,
+          "b": 7,
+          "c": 0,
+          "p_mcnemar": 0.015625,
+          "respondents": 15,
+          "respondents_nonzero": 7,
+          "p_sign_flip_by_respondent": 0.015625
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "correct",
+          "n": 29,
+          "first": 0,
+          "second": 12,
+          "b": 0,
+          "c": 12,
+          "p_mcnemar": 0.00048828125,
+          "respondents": 20,
+          "respondents_nonzero": 10,
+          "p_sign_flip_by_respondent": 0.001953125
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "false_stops",
+          "n": 29,
+          "first": 27,
+          "second": 0,
+          "b": 27,
+          "c": 0,
+          "p_mcnemar": 1.4901161193847656e-08,
+          "respondents": 20,
+          "respondents_nonzero": 19,
+          "p_sign_flip_by_respondent": 3.814697265625e-06
+        },
+        {
+          "comparison": "mistral-nemo-12b: F+S vs F",
+          "measure": "correct_stops",
+          "n": 17,
+          "first": 15,
+          "second": 0,
+          "b": 15,
+          "c": 0,
+          "p_mcnemar": 6.103515625e-05,
+          "respondents": 15,
+          "respondents_nonzero": 13,
+          "p_sign_flip_by_respondent": 0.000244140625
+        }
+      ]
+    }
+  },
+  "cost_sensitivity": {
+    "m=1": {
+      "systems": {
+        "Hybrid": {
+          "false_stops": 4,
+          "missed_stops": 8,
+          "wrong_not_stopped": 5,
+          "loss_constant": 9,
+          "loss_per_k": 8
+        },
+        "Formalizer": {
+          "false_stops": 0,
+          "missed_stops": 22,
+          "wrong_not_stopped": 3,
+          "loss_constant": 3,
+          "loss_per_k": 22
+        },
+        "Formalizer+Stop": {
+          "false_stops": 9,
+          "missed_stops": 5,
+          "wrong_not_stopped": 2,
+          "loss_constant": 11,
+          "loss_per_k": 5
+        }
+      },
+      "lowest_loss": [
+        {
+          "k_from": 0.1,
+          "k_to": 0.4286,
+          "k_from_exact": "1/10",
+          "lowest": [
+            "Formalizer"
+          ]
+        },
+        {
+          "k_from": 0.4286,
+          "k_to": 0.6667,
+          "k_from_exact": "3/7",
+          "lowest": [
+            "Hybrid"
+          ]
+        },
+        {
+          "k_from": 0.6667,
+          "k_to": 10.0,
+          "k_from_exact": "2/3",
+          "lowest": [
+            "Formalizer+Stop"
+          ]
+        }
+      ]
+    },
+    "m=k": {
+      "systems": {
+        "Hybrid": {
+          "false_stops": 4,
+          "missed_stops": 8,
+          "wrong_not_stopped": 5,
+          "loss_constant": 4,
+          "loss_per_k": 13
+        },
+        "Formalizer": {
+          "false_stops": 0,
+          "missed_stops": 22,
+          "wrong_not_stopped": 3,
+          "loss_constant": 0,
+          "loss_per_k": 25
+        },
+        "Formalizer+Stop": {
+          "false_stops": 9,
+          "missed_stops": 5,
+          "wrong_not_stopped": 2,
+          "loss_constant": 9,
+          "loss_per_k": 7
+        }
+      },
+      "lowest_loss": [
+        {
+          "k_from": 0.1,
+          "k_to": 0.3333,
+          "k_from_exact": "1/10",
+          "lowest": [
+            "Formalizer"
+          ]
+        },
+        {
+          "k_from": 0.3333,
+          "k_to": 0.8333,
+          "k_from_exact": "1/3",
+          "lowest": [
+            "Hybrid"
+          ]
+        },
+        {
+          "k_from": 0.8333,
+          "k_to": 10.0,
+          "k_from_exact": "5/6",
+          "lowest": [
+            "Formalizer+Stop"
+          ]
+        }
+      ]
+    }
+  },
+  "sample_flow": {
+    "formalizer_z3_crosscheck": {
+      "cases": 255,
+      "compared": 247,
+      "not_compared": 8,
+      "not_compared_by_reason": {
+        "missing:date": 7,
+        "intent_candidate_mismatch": 1
+      },
+      "not_compared_cases": [
+        {
+          "case_id": "test_S5_004",
+          "set": "test-v4",
+          "status": "clarification",
+          "reason": "missing:date",
+          "unclear": true
+        },
+        {
+          "case_id": "test_S5_014",
+          "set": "test-v4",
+          "status": "clarification",
+          "reason": "missing:date",
+          "unclear": true
+        },
+        {
+          "case_id": "test_S5_019",
+          "set": "test-v4",
+          "status": "clarification",
+          "reason": "missing:date",
+          "unclear": true
+        },
+        {
+          "case_id": "test_S5_024",
+          "set": "test-v4",
+          "status": "clarification",
+          "reason": "missing:date",
+          "unclear": true
+        }
+      ],
+      "not_compared_cases_real_count": 4
+    },
+    "equivalence_run": {
+      "completed_cases": {
+        "dev": 34,
+        "test": 164,
+        "real": 30
+      },
+      "total": 228,
+      "clear_cases_in_packs": {
+        "dev": 34,
+        "test": 164,
+        "real": 30
+      }
+    }
+  },
+  "multimodel_primary_tests": [
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "hypothesis": "H1",
+      "measure": "correct_stops",
+      "n": 36,
+      "f_plus_s": 16,
+      "f": 2,
+      "b": 14,
+      "c": 0,
+      "p": 0.0001220703125,
+      "p_holm": 0.000732421875
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "hypothesis": "H2",
+      "measure": "false_stops",
+      "n": 164,
+      "f_plus_s": 0,
+      "f": 0,
+      "b": 0,
+      "c": 0,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "hypothesis": "H3",
+      "measure": "correct",
+      "n": 164,
+      "f_plus_s": 78,
+      "f": 120,
+      "b": 2,
+      "c": 44,
+      "p": 3.0752289603697136e-11,
+      "p_holm": 3.6902747524436563e-10
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "hypothesis": "H1",
+      "measure": "correct_stops",
+      "n": 25,
+      "f_plus_s": 12,
+      "f": 5,
+      "b": 8,
+      "c": 1,
+      "p": 0.0390625,
+      "p_holm": 0.1171875
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "hypothesis": "H2",
+      "measure": "false_stops",
+      "n": 30,
+      "f_plus_s": 7,
+      "f": 0,
+      "b": 7,
+      "c": 0,
+      "p": 0.015625,
+      "p_holm": 0.0625
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "hypothesis": "H3",
+      "measure": "correct",
+      "n": 30,
+      "f_plus_s": 5,
+      "f": 8,
+      "b": 1,
+      "c": 4,
+      "p": 0.375,
+      "p_holm": 0.75
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "hypothesis": "H1",
+      "measure": "correct_stops",
+      "n": 36,
+      "f_plus_s": 30,
+      "f": 0,
+      "b": 30,
+      "c": 0,
+      "p": 1.862645149230957e-09,
+      "p_holm": 2.0489096641540527e-08
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "hypothesis": "H2",
+      "measure": "false_stops",
+      "n": 164,
+      "f_plus_s": 25,
+      "f": 0,
+      "b": 25,
+      "c": 0,
+      "p": 5.960464477539063e-08,
+      "p_holm": 4.76837158203125e-07
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "hypothesis": "H3",
+      "measure": "correct",
+      "n": 164,
+      "f_plus_s": 70,
+      "f": 108,
+      "b": 4,
+      "c": 42,
+      "p": 5.100190492157708e-09,
+      "p_holm": 5.100190492157708e-08
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "hypothesis": "H1",
+      "measure": "correct_stops",
+      "n": 25,
+      "f_plus_s": 23,
+      "f": 0,
+      "b": 23,
+      "c": 0,
+      "p": 2.384185791015625e-07,
+      "p_holm": 1.6689300537109375e-06
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "hypothesis": "H2",
+      "measure": "false_stops",
+      "n": 30,
+      "f_plus_s": 28,
+      "f": 0,
+      "b": 28,
+      "c": 0,
+      "p": 7.450580596923828e-09,
+      "p_holm": 6.705522537231445e-08
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "hypothesis": "H3",
+      "measure": "correct",
+      "n": 30,
+      "f_plus_s": 0,
+      "f": 12,
+      "b": 0,
+      "c": 12,
+      "p": 0.00048828125,
+      "p_holm": 0.00244140625
+    }
+  ]
+}

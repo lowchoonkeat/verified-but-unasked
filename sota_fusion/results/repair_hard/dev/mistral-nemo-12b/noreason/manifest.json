@@ -1,0 +1,74 @@
+{
+  "model": "mistral-nemo-12b",
+  "mode": "noreason",
+  "model_file": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+  "quantization": "Q4_K_M",
+  "gguf_sha256": "7c1a10d202d8788dbe5628dc962254d10654c853cae6aaeca0618f05490d4a46",
+  "llama_cpp_build": "b13605-2cd6e67b0",
+  "server": {
+    "cmd": [
+      "<ROOT>\\local_models\\llama\\llama-server.exe",
+      "-m",
+      "<ROOT>\\local_models\\gguf\\Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8077",
+      "-ngl",
+      "999",
+      "--parallel",
+      "4",
+      "-c",
+      "16384",
+      "--jinja"
+    ],
+    "slots": 4,
+    "ctx_per_slot": 4096,
+    "n_ctx_per_slot": 4096
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "seed": 0,
+    "max_tokens": 2048,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "cache_prompt": false
+  },
+  "max_iterations": 10,
+  "system": "A customer's same-day booking request has no feasible plan. A constraint solver checked every available slot. Suggest exactly ONE modification that relaxes one of the customer's stated constraints so that a plan can be found, changing as few constraints and as little as possible. Services, date, shop, the rule that services cannot overlap and travel time between shops can never be changed. Allowed fields: time_start (an earlier HH:MM), time_end (a later HH:MM), budget (a higher number in RM), distance (a larger number in km from central Kuala Lumpur), order (new_value 'drop': the services may happen in any order). Only change a constraint that current_intent actually states. Accepted changes stay in current_intent; if it is still infeasible you will be asked again. Never repeat a suggestion the customer refused, and never propose changing a constraint the customer said they will not change.",
+  "schema": {
+    "type": "object",
+    "required": [
+      "field",
+      "new_value",
+      "explanation"
+    ],
+    "properties": {
+      "field": {
+        "type": "string",
+        "enum": [
+          "time_start",
+          "time_end",
+          "budget",
+          "distance",
+          "order"
+        ]
+      },
+      "new_value": {
+        "type": "string",
+        "pattern": "^(drop|[0-2][0-9]:[0-5][0-9]|[0-9]{1,5}(\\.[0-9]{1,2})?)$"
+      },
+      "explanation": {
+        "type": "string",
+        "maxLength": 300
+      }
+    }
+  },
+  "cases_sha256": "1431c079e713b3e22eab8990cb5ca12460457b08e9aa9fc96d6e706f2e5d669c",
+  "llm_repair_sha256": "a36ea623ac93a1cad5f7d59e240388f0a95eab6cde527c19ef80ee87668d9551",
+  "repair_sha256": "f71c7a13cde56ae8f37707199d611feca21fe6b314778822251b629ace2089cc",
+  "plan_sha256": "039a453d42975ba317528e3bdc4a668051fbee7477c6eb8a602e5b7aee1ef7ef",
+  "created_utc": "2026-12-22T22:20:45.220550+00:00"
+}

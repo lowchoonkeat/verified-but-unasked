@@ -1,0 +1,11 @@
+{
+  "cases_with_gemini_calls": 200,
+  "final_status_counts": {
+    "A3I-0 ok": 198,
+    "A3I-0 unavailable": 2
+  },
+  "not_ok": [
+    "A3I-0 test_S2_007: unavailable",
+    "A3I-0 test_S3_001: unavailable"
+  ]
+}

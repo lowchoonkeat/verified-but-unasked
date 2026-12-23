@@ -1,0 +1,7 @@
+{
+  "cases_with_gemini_calls": 200,
+  "final_status_counts": {
+    "A3I-0 ok": 200
+  },
+  "not_ok": []
+}

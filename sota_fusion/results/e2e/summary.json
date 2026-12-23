@@ -1,0 +1,91 @@
+{
+  "dev": {
+    "a4_completed_with_no_plan": 6,
+    "excluded_intent_candidate_mismatch": 0,
+    "mismatch_case_ids": [],
+    "repair_attempted": 6,
+    "kinds": {
+      "repair": 6
+    },
+    "proposals": 6,
+    "proposals_certified": 6,
+    "proposals_checked_against_gold": 6,
+    "proposals_with_undisclosed_gold_violation": [],
+    "gold_feasible_but_a4_had_no_plan": [],
+    "gold_status_not_completed": [],
+    "proposals_on_gold_not_completed": [],
+    "scored_solving_rate_logged": 0.85,
+    "scored_solving_rate_rescored": 0.85,
+    "scored_numbers_unchanged": true,
+    "predictions_sha256": "6f6456e19993286991e40e5a3b7e790a85099826a1fe09af72fa6830753d9ffd"
+  },
+  "test": {
+    "a4_completed_with_no_plan": 39,
+    "excluded_intent_candidate_mismatch": 0,
+    "mismatch_case_ids": [],
+    "repair_attempted": 39,
+    "kinds": {
+      "unrepairable": 1,
+      "repair": 30,
+      "pool_cap": 8
+    },
+    "proposals": 38,
+    "proposals_certified": 38,
+    "proposals_checked_against_gold": 30,
+    "proposals_with_undisclosed_gold_violation": [],
+    "gold_feasible_but_a4_had_no_plan": [
+      "test_S2_023"
+    ],
+    "gold_status_not_completed": [
+      "test_S5_001",
+      "test_S5_006",
+      "test_S5_011",
+      "test_S5_016",
+      "test_S6_002",
+      "test_S6_006",
+      "test_S6_010",
+      "test_S6_014"
+    ],
+    "proposals_on_gold_not_completed": [
+      "test_S5_001",
+      "test_S5_006",
+      "test_S5_011",
+      "test_S5_016",
+      "test_S6_002",
+      "test_S6_006",
+      "test_S6_010",
+      "test_S6_014"
+    ],
+    "scored_solving_rate_logged": 0.795,
+    "scored_solving_rate_rescored": 0.795,
+    "scored_numbers_unchanged": true,
+    "predictions_sha256": "e7e779394caf4507db4d96fa737c6790ee7e492a2408af80b5d8b5a8171b67e2"
+  },
+  "real": {
+    "a4_completed_with_no_plan": 10,
+    "excluded_intent_candidate_mismatch": 1,
+    "mismatch_case_ids": [],
+    "mismatch_case_ids_real_count": 1,
+    "repair_attempted": 9,
+    "kinds": {
+      "pool_cap": 6,
+      "unrepairable": 1,
+      "repair": 2
+    },
+    "proposals": 8,
+    "proposals_certified": 8,
+    "proposals_checked_against_gold": 1,
+    "proposals_with_undisclosed_gold_violation": [],
+    "proposals_with_undisclosed_gold_violation_real_count": 1,
+    "gold_feasible_but_a4_had_no_plan": [],
+    "gold_feasible_but_a4_had_no_plan_real_count": 1,
+    "gold_status_not_completed": [],
+    "gold_status_not_completed_real_count": 8,
+    "proposals_on_gold_not_completed": [],
+    "proposals_on_gold_not_completed_real_count": 7,
+    "scored_solving_rate_logged": 0.38181818181818183,
+    "scored_solving_rate_rescored": 0.38181818181818183,
+    "scored_numbers_unchanged": true,
+    "predictions_sha256": "dd28eba5fb48db65f104632601ed8033ff2a995ccef89916ea8f901c17e08a4e"
+  }
+}

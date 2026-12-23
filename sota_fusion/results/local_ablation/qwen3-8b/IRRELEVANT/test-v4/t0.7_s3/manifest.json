@@ -1,0 +1,55 @@
+{
+  "model": "qwen3-8b",
+  "model_file": "Qwen3-8B-Q4_K_M.gguf",
+  "quantization": "Q4_K_M",
+  "gguf_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+  "llama_cpp_build": "b13605-2cd6e67b0",
+  "server": {
+    "cmd": [
+      "<ROOT>\\local_models\\llama\\llama-server.exe",
+      "-m",
+      "<ROOT>\\local_models\\gguf\\Qwen3-8B-Q4_K_M.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8077",
+      "-ngl",
+      "999",
+      "--parallel",
+      "4",
+      "-c",
+      "16384",
+      "--jinja"
+    ],
+    "slots": 4,
+    "ctx_per_slot": 4096,
+    "n_ctx_per_slot": 4096
+  },
+  "sampling": {
+    "temperature": 0.7,
+    "seed": 3,
+    "max_tokens": 2048,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "cache_prompt": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "workers": 4,
+  "condition": "IRRELEVANT",
+  "adapter_config_id": "abl-irrelevant-v1",
+  "pack": "test-v4",
+  "split": "held_out",
+  "n_cases": 200,
+  "pack_sha256": "af243ddc2c80253ce704d609dc20b6058c38b05004fe17a632d2026068aafc15",
+  "system_sha256": "0d4ca3d68ce4754ee77ec88bf95643a34d6fbe5c17a99048a2d05bc55218d855",
+  "schema_sha256": "f41fe1293872600241c93976cb2df361dec06a3f54d0e6d238c68cfb7ef47c27",
+  "schema_sent_sha256": "b4c97f93bda0b9d76562181f1f0e5f7f5dee20034a3b569db75e2786376da441",
+  "plan_sha256": "a5e14ae67a19c2f1efc7a39adb94d7bde971ff668e0cb542179c3cca06650138",
+  "created_utc": "2026-12-22T19:46:11.234199+00:00",
+  "plan": "ABLATION_PLAN.md",
+  "system": "Translate a customer's booking request into constraints for a solver. Use only what the request states; put null for anything not stated. services: the requested services, mapped to Hair, Nail, Facial, Badminton, Gym, Swimming. date: the one requested day as YYYY-MM-DD, resolved against the scenario clock. time_start and time_end: the earliest start and latest end of the whole visit, 24-hour HH:MM; give only the side that is stated, and null for vague wording without a clock time or a definite part of the day. order: the services in visit sequence, only if the request states a sequence (a plain list joined by 'and' is not an order). budget: the total limit in RM. distance: the limit in km from central Kuala Lumpur.\n\nBackground on the office building:\n- The lobby has a grey stone floor and two large windows that face the garden. The walls are painted white and the ceiling is made of light wood panels.\n- The kitchen on the ground floor has a coffee machine, a water filter and a shelf with cups. Staff wash their own cups and wipe the table when it is dirty.\n- The meeting rooms are named after trees: Oak, Maple, Birch and Pine. Each room has a round table, a screen on the wall and a small lamp in the corner.\n- The printer uses recycled paper. Spare paper is kept in the cupboard beside the stairs, together with pens, envelopes and tape.\n- The garden behind the building has a wooden bench, a pond with fish and several old fruit trees. Birds often nest in the hedge near the fence.\n- The roof is covered with solar panels, and rain water is collected in a tank for the plants.\n- The carpet in the library is blue. The chairs are soft, and the shelves hold novels, maps and dictionaries."
+}

@@ -1,0 +1,113 @@
+{
+  "mode": "det",
+  "stopped": null,
+  "packs": {
+    "dev": {
+      "infeasible_completed_cases": 6,
+      "agree_all": {
+        "records": 6,
+        "pool_cap": 0,
+        "repairable": 6,
+        "success": 6,
+        "success_excluding_pool_cap": 6,
+        "repairable_excluding_pool_cap": 6,
+        "constraints_changed_count": {
+          "1": 6
+        },
+        "changed_sets": {
+          "time_start": 1,
+          "time_end": 3,
+          "budget": 1,
+          "distance": 1
+        },
+        "mean_cost_successful": 2.0429
+      },
+      "pinned": {
+        "records": 6,
+        "pool_cap": 0,
+        "repairable": 4,
+        "success": 4,
+        "success_excluding_pool_cap": 4,
+        "repairable_excluding_pool_cap": 4,
+        "constraints_changed_count": {
+          "1": 4
+        },
+        "changed_sets": {
+          "time_end": 1,
+          "time_start": 3
+        },
+        "mean_cost_successful": 1.3125
+      }
+    },
+    "test": {
+      "infeasible_completed_cases": 30,
+      "agree_all": {
+        "records": 30,
+        "pool_cap": 0,
+        "repairable": 30,
+        "success": 30,
+        "success_excluding_pool_cap": 30,
+        "repairable_excluding_pool_cap": 30,
+        "constraints_changed_count": {
+          "1": 30
+        },
+        "changed_sets": {
+          "time_end": 14,
+          "budget": 7,
+          "distance": 7,
+          "time_start": 2
+        },
+        "mean_cost_successful": 1.4592
+      },
+      "pinned": {
+        "records": 30,
+        "pool_cap": 0,
+        "repairable": 16,
+        "success": 16,
+        "success_excluding_pool_cap": 16,
+        "repairable_excluding_pool_cap": 16,
+        "constraints_changed_count": {
+          "1": 16
+        },
+        "changed_sets": {
+          "time_start": 14,
+          "time_end": 2
+        },
+        "mean_cost_successful": 1.3229
+      }
+    },
+    "real": {
+      "infeasible_completed_cases": 2,
+      "agree_all": {
+        "records": 2,
+        "pool_cap": 2,
+        "repairable": 2,
+        "success": 2,
+        "success_excluding_pool_cap": 0,
+        "repairable_excluding_pool_cap": 0,
+        "constraints_changed_count": {
+          "0": 2
+        },
+        "changed_sets": {
+          "none": 2
+        },
+        "mean_cost_successful": null
+      },
+      "pinned": {
+        "records": 2,
+        "pool_cap": 2,
+        "repairable": 2,
+        "success": 2,
+        "success_excluding_pool_cap": 0,
+        "repairable_excluding_pool_cap": 0,
+        "constraints_changed_count": {
+          "0": 2
+        },
+        "changed_sets": {
+          "none": 2
+        },
+        "mean_cost_successful": null
+      }
+    }
+  }
+}

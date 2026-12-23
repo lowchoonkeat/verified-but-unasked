@@ -1,0 +1,56 @@
+{
+  "model": "qwen3-8b",
+  "system": "A4",
+  "pack": "test-v4",
+  "split": "held_out",
+  "limit": null,
+  "n_cases": 200,
+  "gguf_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+  "llama_cpp_build": "b13605-2cd6e67b0",
+  "ctx_per_slot": 16384,
+  "server": {
+    "cmd": [
+      "<ROOT>\\local_models\\llama\\llama-server.exe",
+      "-m",
+      "<ROOT>\\local_models\\gguf\\Qwen3-8B-Q4_K_M.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8077",
+      "-ngl",
+      "999",
+      "--parallel",
+      "2",
+      "-c",
+      "32768",
+      "--jinja"
+    ],
+    "slots": 2,
+    "n_ctx_per_slot": 16384
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "seed": 0,
+    "max_tokens": 2048,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "cache_prompt": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "pack_sha256": "af243ddc2c80253ce704d609dc20b6058c38b05004fe17a632d2026068aafc15",
+  "system_prompt_sha256": "a3755364657ff24f3beeffecba2b762d7b9941b1b5e446003dc70cd7c7909dc2",
+  "schema_sha256": "fdf87a21e0ba4cb308e8175cb1bd26275850e8bb72dcd8ac51fc72aa93ee6edc",
+  "schema_sent_sha256": "fdf87a21e0ba4cb308e8175cb1bd26275850e8bb72dcd8ac51fc72aa93ee6edc",
+  "adapter_config_hash_repo": "7aa0ce5dd468feacdc555dd561b34894e33293a3264c70429d15159956cbc352",
+  "adapter_config_hash_run": "4c5a3a2c6ecb3f34cd6708b9e72ed4282b959e817030f6ebc96ed3e356a0b4b9",
+  "relaxed_limits": {
+    "per_attempt_timeout_seconds": 900.0,
+    "total_budget_seconds": 3600.0
+  },
+  "plan_sha256": "0219b2a9f3f395b3f3642ffc72a809184edb101fe3df811e233fb2d4d85726be",
+  "created_utc": "2026-12-23T00:37:51.202289+00:00"
+}

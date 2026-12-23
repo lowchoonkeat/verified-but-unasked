@@ -1,0 +1,21 @@
+{
+  "cases_with_gemini_calls": 40,
+  "final_status_counts": {
+    "A3I-0 ok": 28,
+    "A3I-0 unavailable": 12
+  },
+  "not_ok": [
+    "A3I-0 dev_S1_002: unavailable",
+    "A3I-0 dev_S1_003: unavailable",
+    "A3I-0 dev_S1_005: unavailable",
+    "A3I-0 dev_S1_007: unavailable",
+    "A3I-0 dev_S2_002: unavailable",
+    "A3I-0 dev_S2_004: unavailable",
+    "A3I-0 dev_S2_006: unavailable",
+    "A3I-0 dev_S2_007: unavailable",
+    "A3I-0 dev_S3_001: unavailable",
+    "A3I-0 dev_S3_002: unavailable",
+    "A3I-0 dev_S3_006: unavailable",
+    "A3I-0 dev_S6_003: unavailable"
+  ]
+}

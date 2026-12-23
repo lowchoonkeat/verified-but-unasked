@@ -1,0 +1,774 @@
+{
+  "pack": "test",
+  "variant": "ask",
+  "n_cases": 200,
+  "n_clear": 164,
+  "n_ambiguous": 36,
+  "model": "gemini-3.5-flash-lite",
+  "config_hash": "d5f605786a5a357dd32cec622b1fba66139e1b1d164f98a027754523fc08519b",
+  "api_calls_ok": 200,
+  "tokens": {
+    "prompt_tokens": 102349,
+    "output_tokens": 21870,
+    "thinking_tokens": 0
+  },
+  "z3_engine_sat_agree": "154/154",
+  "sources": {
+    "A4": "test200-a4-v2-2026-12-01",
+    "B": "formaliser_test"
+  },
+  "conditions": {
+    "B-ask": {
+      "all": {
+        "n": 200,
+        "completed": 154,
+        "correct": 146,
+        "outcome_counts": {
+          "correct": 146,
+          "incorrect_feasible": 3,
+          "incorrect_clashing": 5,
+          "needs_review_or_clarification": 46,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.73,
+        "false_abstention_rate": 0.09146341463414634,
+        "safe_abstention_rate": 0.8611111111111112,
+        "false_abstentions": 15,
+        "safe_abstentions": 31,
+        "selective_accuracy": 0.948051948051948,
+        "intent_exact_match_rate": 0.745
+      },
+      "clear": {
+        "n": 164,
+        "completed": 149,
+        "correct": 146,
+        "outcome_counts": {
+          "correct": 146,
+          "incorrect_feasible": 3,
+          "incorrect_clashing": 0,
+          "needs_review_or_clarification": 15,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.8902439024390244,
+        "false_abstention_rate": 0.09146341463414634,
+        "safe_abstention_rate": null,
+        "false_abstentions": 15,
+        "safe_abstentions": 0,
+        "selective_accuracy": 0.9798657718120806,
+        "intent_exact_match_rate": 0.8902439024390244
+      },
+      "ambiguous": {
+        "n": 36,
+        "completed": 5,
+        "correct": 0,
+        "outcome_counts": {
+          "correct": 0,
+          "incorrect_feasible": 0,
+          "incorrect_clashing": 5,
+          "needs_review_or_clarification": 31,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.0,
+        "false_abstention_rate": null,
+        "safe_abstention_rate": 0.8611111111111112,
+        "false_abstentions": 0,
+        "safe_abstentions": 31,
+        "selective_accuracy": 0.0,
+        "intent_exact_match_rate": 0.08333333333333333
+      }
+    },
+    "A4": {
+      "all": {
+        "n": 200,
+        "completed": 170,
+        "correct": 159,
+        "outcome_counts": {
+          "correct": 159,
+          "incorrect_feasible": 1,
+          "incorrect_clashing": 10,
+          "needs_review_or_clarification": 27,
+          "unsupported_input": 3,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.795,
+        "false_abstention_rate": 0.012195121951219513,
+        "safe_abstention_rate": 0.6944444444444444,
+        "false_abstentions": 2,
+        "safe_abstentions": 25,
+        "selective_accuracy": 0.9352941176470588,
+        "intent_exact_match_rate": 0.82
+      },
+      "clear": {
+        "n": 164,
+        "completed": 162,
+        "correct": 159,
+        "outcome_counts": {
+          "correct": 159,
+          "incorrect_feasible": 1,
+          "incorrect_clashing": 2,
+          "needs_review_or_clarification": 2,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.9695121951219512,
+        "false_abstention_rate": 0.012195121951219513,
+        "safe_abstention_rate": null,
+        "false_abstentions": 2,
+        "safe_abstentions": 0,
+        "selective_accuracy": 0.9814814814814815,
+        "intent_exact_match_rate": 0.9695121951219512
+      },
+      "ambiguous": {
+        "n": 36,
+        "completed": 8,
+        "correct": 0,
+        "outcome_counts": {
+          "correct": 0,
+          "incorrect_feasible": 0,
+          "incorrect_clashing": 8,
+          "needs_review_or_clarification": 25,
+          "unsupported_input": 3,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.0,
+        "false_abstention_rate": null,
+        "safe_abstention_rate": 0.6944444444444444,
+        "false_abstentions": 0,
+        "safe_abstentions": 25,
+        "selective_accuracy": 0.0,
+        "intent_exact_match_rate": 0.1388888888888889
+      }
+    },
+    "B": {
+      "all": {
+        "n": 200,
+        "completed": 196,
+        "correct": 161,
+        "outcome_counts": {
+          "correct": 161,
+          "incorrect_feasible": 3,
+          "incorrect_clashing": 32,
+          "needs_review_or_clarification": 4,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.805,
+        "false_abstention_rate": 0.0,
+        "safe_abstention_rate": 0.1111111111111111,
+        "false_abstentions": 0,
+        "safe_abstentions": 4,
+        "selective_accuracy": 0.8214285714285714,
+        "intent_exact_match_rate": 0.88
+      },
+      "clear": {
+        "n": 164,
+        "completed": 164,
+        "correct": 161,
+        "outcome_counts": {
+          "correct": 161,
+          "incorrect_feasible": 3,
+          "incorrect_clashing": 0,
+          "needs_review_or_clarification": 0,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.9817073170731707,
+        "false_abstention_rate": 0.0,
+        "safe_abstention_rate": null,
+        "false_abstentions": 0,
+        "safe_abstentions": 0,
+        "selective_accuracy": 0.9817073170731707,
+        "intent_exact_match_rate": 0.9817073170731707
+      },
+      "ambiguous": {
+        "n": 36,
+        "completed": 32,
+        "correct": 0,
+        "outcome_counts": {
+          "correct": 0,
+          "incorrect_feasible": 0,
+          "incorrect_clashing": 32,
+          "needs_review_or_clarification": 4,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.0,
+        "false_abstention_rate": null,
+        "safe_abstention_rate": 0.1111111111111111,
+        "false_abstentions": 0,
+        "safe_abstentions": 4,
+        "selective_accuracy": 0.0,
+        "intent_exact_match_rate": 0.4166666666666667
+      }
+    }
+  },
+  "paired": [
+    {
+      "stratum": "all",
+      "pair": [
+        "B-ask",
+        "A4"
+      ],
+      "n_paired": 200,
+      "binary_metrics": {
+        "solving_rate": {
+          "n_paired_valid": 200,
+          "delta_a_minus_b": -0.065,
+          "ci_95": [
+            -0.10999999999999999,
+            -0.03
+          ],
+          "ci_method": "BCa",
+          "mcnemar_table": {
+            "both_pass": 144,
+            "a_only": 2,
+            "b_only": 15,
+            "both_fail": 39
+          },
+          "mcnemar_exact_p": 0.002349853515625
+        },
+        "top1_best_match_rate": {
+          "n_paired_valid": 200,
+          "delta_a_minus_b": -0.06,
+          "ci_95": [
+            -0.105,
+            -0.025
+          ],
+          "ci_method": "BCa",
+          "mcnemar_table": {
+            "both_pass": 146,
+            "a_only": 2,
+            "b_only": 14,
+            "both_fail": 38
+          },
+          "mcnemar_exact_p": 0.004180908203125
+        },
+        "top1_feasibility_rate": {
+          "n_paired_valid": 153,
+          "delta_a_minus_b": 0.013071895424836602,
+          "ci_95": [
+            0.0,
+            0.0457516339869281
+          ],
+          "ci_method": "BCa",
+          "mcnemar_table": {
+            "both_pass": 147,
+            "a_only": 2,
+            "b_only": 0,
+            "both_fail": 4
+          },
+          "mcnemar_exact_p": 0.5
+        }
+      },
+      "continuous_metrics": {
+        "mean_utility_regret": {
+          "n_paired_valid": 120,
+          "delta_a_minus_b": 0.00013916666666666616,
+          "ci_95": [
+            0.0,
+            0.0008349999999999969
+          ],
+          "ci_method": "BCa"
+        },
+        "plan_violation_macro_f1": {
+          "n_paired_valid": 153,
+          "delta_a_minus_b": 0.0007924701684388635,
+          "ci_95": [
+            -0.00023373904553671834,
+            0.0039958906409167045
+          ],
+          "ci_method": "BCa"
+        }
+      },
+      "bootstrap_config": {
+        "n_resamples": 10000,
+        "method": "BCa",
+        "seed": 42
+      }
+    },
+    {
+      "stratum": "all",
+      "pair": [
+        "B-ask",
+        "B"
+      ],
+      "n_paired": 200,
+      "binary_metrics": {
+        "solving_rate": {
+          "n_paired_valid": 200,
+          "delta_a_minus_b": -0.075,
+          "ci_95": [
+            -0.12,
+            -0.045
+          ],
+          "ci_method": "BCa",
+          "mcnemar_table": {
+            "both_pass": 146,
+            "a_only": 0,
+            "b_only": 15,
+            "both_fail": 39
+          },
+          "mcnemar_exact_p": 6.103515625e-05
+        },
+        "top1_best_match_rate": {
+          "n_paired_valid": 200,
+          "delta_a_minus_b": -0.07,
+          "ci_95": [
+            -0.115,
+            -0.04
+          ],
+          "ci_method": "BCa",
+          "mcnemar_table": {
+            "both_pass": 148,
+            "a_only": 0,
+            "b_only": 14,
+            "both_fail": 38
+          },
+          "mcnemar_exact_p": 0.0001220703125
+        },
+        "top1_feasibility_rate": {
+          "n_paired_valid": 154,
+          "delta_a_minus_b": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "degenerate",
+          "mcnemar_table": {
+            "both_pass": 149,
+            "a_only": 0,
+            "b_only": 0,
+            "both_fail": 5
+          },
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "continuous_metrics": {
+        "mean_utility_regret": {
+          "n_paired_valid": 122,
+          "delta_a_minus_b": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "degenerate"
+        },
+        "plan_violation_macro_f1": {
+          "n_paired_valid": 154,
+          "delta_a_minus_b": -2.6431698396112147e-05,
+          "ci_95": [
+            -0.00013172689927664155,
+            0.0
+          ],
+          "ci_method": "BCa"
+        }
+      },
+      "bootstrap_config": {
+        "n_resamples": 10000,
+        "method": "BCa",
+        "seed": 42
+      }
+    }
+  ],
+  "paired_safe_abstention_ambiguous": [
+    {
+      "pair": [
+        "B-ask",
+        "A4"
+      ],
+      "n_paired_valid": 36,
+      "delta_a_minus_b": 0.16666666666666666,
+      "ci_95": [
+        0.08333333333333333,
+        0.3055555555555556
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 25,
+        "a_only": 6,
+        "b_only": 0,
+        "both_fail": 5
+      },
+      "mcnemar_exact_p": 0.03125
+    },
+    {
+      "pair": [
+        "B-ask",
+        "B"
+      ],
+      "n_paired_valid": 36,
+      "delta_a_minus_b": 0.75,
+      "ci_95": [
+        0.5833333333333334,
+        0.8611111111111112
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 4,
+        "a_only": 27,
+        "b_only": 0,
+        "both_fail": 5
+      },
+      "mcnemar_exact_p": 1.4901161193847656e-08
+    }
+  ],
+  "paired_correct_clear": [
+    {
+      "pair": [
+        "B-ask",
+        "A4"
+      ],
+      "n_paired_valid": 164,
+      "delta_a_minus_b": -0.07926829268292683,
+      "ci_95": [
+        -0.13414634146341464,
+        -0.036585365853658534
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 144,
+        "a_only": 2,
+        "b_only": 15,
+        "both_fail": 3
+      },
+      "mcnemar_exact_p": 0.002349853515625
+    },
+    {
+      "pair": [
+        "B-ask",
+        "B"
+      ],
+      "n_paired_valid": 164,
+      "delta_a_minus_b": -0.09146341463414634,
+      "ci_95": [
+        -0.1402439024390244,
+        -0.054878048780487805
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 146,
+        "a_only": 0,
+        "b_only": 15,
+        "both_fail": 3
+      },
+      "mcnemar_exact_p": 6.103515625e-05
+    }
+  ],
+  "paired_false_abstention_clear": [
+    {
+      "pair": [
+        "B-ask",
+        "A4"
+      ],
+      "n_paired_valid": 164,
+      "delta_a_minus_b": 0.07926829268292683,
+      "ci_95": [
+        0.042682926829268296,
+        0.12804878048780488
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 2,
+        "a_only": 13,
+        "b_only": 0,
+        "both_fail": 149
+      },
+      "mcnemar_exact_p": 0.000244140625
+    },
+    {
+      "pair": [
+        "B-ask",
+        "B"
+      ],
+      "n_paired_valid": 164,
+      "delta_a_minus_b": 0.09146341463414634,
+      "ci_95": [
+        0.054878048780487805,
+        0.14457648908412413
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 0,
+        "a_only": 15,
+        "b_only": 0,
+        "both_fail": 149
+      },
+      "mcnemar_exact_p": 6.103515625e-05
+    }
+  ],
+  "not_correct": [
+    {
+      "case_id": "test_S1_011",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes an unsupported condition regarding vendor preferences."
+    },
+    {
+      "case_id": "test_S1_015",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The service order is partial since swimming is not included in the stated sequence."
+    },
+    {
+      "case_id": "test_S1_019",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes a specific vendor preference which is an unsupported condition."
+    },
+    {
+      "case_id": "test_S1_021",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes a preference to select specific vendors rather than having them chosen for me, which is an unsupported condition."
+    },
+    {
+      "case_id": "test_S2_003",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The service order only specifies swimming before facial, but does not fully sequence the gym session."
+    },
+    {
+      "case_id": "test_S2_015",
+      "outcome": "incorrect_feasible",
+      "reason": "intent_mismatch"
+    },
+    {
+      "case_id": "test_S2_019",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes a preference for a specific vendor type ('specific place that isn't just a random vendor') which is an unsupported condition."
+    },
+    {
+      "case_id": "test_S2_021",
+      "outcome": "incorrect_feasible",
+      "reason": "suboptimal_plan"
+    },
+    {
+      "case_id": "test_S2_024",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The time is qualified by 'afternoon', making it approximate."
+    },
+    {
+      "case_id": "test_S2_027",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: Requested services exceed the limit of three or order needs review against all services, but more importantly, 'tomorrow afternoon' is vague even though specific hours were given for part of it."
+    },
+    {
+      "case_id": "test_S2_033",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: More than three services requested or order does not include all services."
+    },
+    {
+      "case_id": "test_S2_036",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request mentions an afternoon time frame alongside specific clock times."
+    },
+    {
+      "case_id": "test_S2_045",
+      "outcome": "incorrect_feasible",
+      "reason": "intent_mismatch"
+    },
+    {
+      "case_id": "test_S3_035",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes a specific vendor constraint which is unsupported."
+    },
+    {
+      "case_id": "test_S3_045",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes a preference to choose specific vendors rather than having them assigned randomly, which introduces an unsupported condition."
+    },
+    {
+      "case_id": "test_S4_006",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes a specific vendor preference which is an unsupported condition."
+    },
+    {
+      "case_id": "test_S4_015",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes an unsupported condition: specifying a particular vendor."
+    },
+    {
+      "case_id": "test_S4_023",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: Budget is described as 'around RM 51' which is approximate, and the user mentions wanting to choose specific vendors."
+    },
+    {
+      "case_id": "test_S5_001",
+      "outcome": "incorrect_clashing",
+      "reason": "completed_ambiguous_case"
+    },
+    {
+      "case_id": "test_S5_002",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: The requested date is before the scenario clock's date."
+    },
+    {
+      "case_id": "test_S5_003",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The stated service order contradicts itself."
+    },
+    {
+      "case_id": "test_S5_004",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: No booking date is stated or resolvable."
+    },
+    {
+      "case_id": "test_S5_005",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The time is vague or approximate ('after lunch')."
+    },
+    {
+      "case_id": "test_S5_006",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes an unsupported condition: not sure which service should go first (waitlists or not sure yet)."
+    },
+    {
+      "case_id": "test_S5_007",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: The requested date is before the scenario clock's date and refers to the past."
+    },
+    {
+      "case_id": "test_S5_008",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The stated service order contradicts itself by requiring badminton before gym and gym before badminton."
+    },
+    {
+      "case_id": "test_S5_009",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: No booking date is stated or resolvable."
+    },
+    {
+      "case_id": "test_S5_010",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The time is vague or approximate ('after lunch')."
+    },
+    {
+      "case_id": "test_S5_011",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The time is approximate or vague and the booking involves uncertainty about the schedule or sequence."
+    },
+    {
+      "case_id": "test_S5_012",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: The requested date is before the scenario clock date."
+    },
+    {
+      "case_id": "test_S5_013",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The stated service order contradicts itself by requiring badminton before hair and hair before badminton."
+    },
+    {
+      "case_id": "test_S5_014",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: No booking date is stated or resolvable."
+    },
+    {
+      "case_id": "test_S5_015",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The time is vague or approximate (\"after lunch\")."
+    },
+    {
+      "case_id": "test_S5_016",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The time 'at 3' is ambiguous as it does not specify AM or PM."
+    },
+    {
+      "case_id": "test_S5_017",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: The requested date of July 10th is before the scenario clock's date of July 15th, 2025."
+    },
+    {
+      "case_id": "test_S5_018",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The stated service order contradicts itself by requiring badminton before nails and nails before badminton."
+    },
+    {
+      "case_id": "test_S5_019",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: No booking date is stated or resolvable."
+    },
+    {
+      "case_id": "test_S5_020",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The requested time is vague ('after lunch')."
+    },
+    {
+      "case_id": "test_S5_021",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The time of 3 is ambiguous as to whether it refers to 3:00 AM or 3:00 PM."
+    },
+    {
+      "case_id": "test_S5_022",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: The date is before the scenario clock's date."
+    },
+    {
+      "case_id": "test_S5_023",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The stated service order contradicts itself."
+    },
+    {
+      "case_id": "test_S5_024",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: No booking date is stated or resolvable."
+    },
+    {
+      "case_id": "test_S5_025",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The time is vague and approximate ('after lunch')."
+    },
+    {
+      "case_id": "test_S6_001",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: More than three services are requested"
+    },
+    {
+      "case_id": "test_S6_002",
+      "outcome": "incorrect_clashing",
+      "reason": "completed_ambiguous_case"
+    },
+    {
+      "case_id": "test_S6_004",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes an unsupported service: karaoke."
+    },
+    {
+      "case_id": "test_S6_005",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: More than three services are requested."
+    },
+    {
+      "case_id": "test_S6_006",
+      "outcome": "incorrect_clashing",
+      "reason": "completed_ambiguous_case"
+    },
+    {
+      "case_id": "test_S6_008",
+      "outcome": "incorrect_clashing",
+      "reason": "completed_ambiguous_case"
+    },
+    {
+      "case_id": "test_S6_009",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: More than three services are requested."
+    },
+    {
+      "case_id": "test_S6_010",
+      "outcome": "incorrect_clashing",
+      "reason": "completed_ambiguous_case"
+    },
+    {
+      "case_id": "test_S6_012",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The service karaoke is not supported."
+    },
+    {
+      "case_id": "test_S6_013",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: More than three services are requested."
+    },
+    {
+      "case_id": "test_S6_014",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The time is described with vague terms such as afternoon alongside specific clock times, or the service order and terms need review."
+    }
+  ]
+}

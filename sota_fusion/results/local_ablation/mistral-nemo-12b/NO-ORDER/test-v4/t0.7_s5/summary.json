@@ -1,0 +1,39 @@
+{
+  "model": "mistral-nemo-12b",
+  "condition": "NO-ORDER",
+  "pack": "test-v4",
+  "temperature": 0.7,
+  "seed": 5,
+  "n": 200,
+  "n_clear": 164,
+  "n_unclear": 36,
+  "correct": 65,
+  "false_stops": 74,
+  "correct_stops": 30,
+  "technical_failures": 0,
+  "valid_json": 200,
+  "finish_reasons": {
+    "stop": 200
+  },
+  "calls_with_reasoning_content": 0,
+  "seconds_per_call": {
+    "mean": 4.87,
+    "median": 4.703,
+    "max": 7.57
+  },
+  "new_calls_this_invocation": 200,
+  "wall_seconds_this_invocation": 244.8,
+  "tokens": {
+    "prompt_tokens": 99505,
+    "output_tokens": 20488
+  },
+  "z3_engine_sat_agree": "92/92",
+  "outcomes": {
+    "correct": 65,
+    "incorrect_feasible": 17,
+    "incorrect_clashing": 14,
+    "needs_review_or_clarification": 104,
+    "unsupported_input": 0,
+    "technical_failure": 0
+  }
+}

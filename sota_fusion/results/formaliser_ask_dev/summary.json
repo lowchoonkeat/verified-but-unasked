@@ -1,0 +1,554 @@
+{
+  "pack": "dev",
+  "variant": "ask",
+  "n_cases": 40,
+  "n_clear": 34,
+  "n_ambiguous": 6,
+  "model": "gemini-3.5-flash-lite",
+  "config_hash": "d5f605786a5a357dd32cec622b1fba66139e1b1d164f98a027754523fc08519b",
+  "api_calls_ok": 40,
+  "tokens": {
+    "prompt_tokens": 20376,
+    "output_tokens": 4431,
+    "thinking_tokens": 0
+  },
+  "z3_engine_sat_agree": "32/32",
+  "sources": {
+    "A4": "dev-a4-v2-dev40-2026-12-01",
+    "B": "formaliser_dev"
+  },
+  "conditions": {
+    "B-ask": {
+      "all": {
+        "n": 40,
+        "completed": 32,
+        "correct": 30,
+        "outcome_counts": {
+          "correct": 30,
+          "incorrect_feasible": 2,
+          "incorrect_clashing": 0,
+          "needs_review_or_clarification": 8,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.75,
+        "false_abstention_rate": 0.058823529411764705,
+        "safe_abstention_rate": 1.0,
+        "false_abstentions": 2,
+        "safe_abstentions": 6,
+        "selective_accuracy": 0.9375,
+        "intent_exact_match_rate": 0.75
+      },
+      "clear": {
+        "n": 34,
+        "completed": 32,
+        "correct": 30,
+        "outcome_counts": {
+          "correct": 30,
+          "incorrect_feasible": 2,
+          "incorrect_clashing": 0,
+          "needs_review_or_clarification": 2,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.8823529411764706,
+        "false_abstention_rate": 0.058823529411764705,
+        "safe_abstention_rate": null,
+        "false_abstentions": 2,
+        "safe_abstentions": 0,
+        "selective_accuracy": 0.9375,
+        "intent_exact_match_rate": 0.8823529411764706
+      },
+      "ambiguous": {
+        "n": 6,
+        "completed": 0,
+        "correct": 0,
+        "outcome_counts": {
+          "correct": 0,
+          "incorrect_feasible": 0,
+          "incorrect_clashing": 0,
+          "needs_review_or_clarification": 6,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.0,
+        "false_abstention_rate": null,
+        "safe_abstention_rate": 1.0,
+        "false_abstentions": 0,
+        "safe_abstentions": 6,
+        "selective_accuracy": null,
+        "intent_exact_match_rate": null
+      }
+    },
+    "A4": {
+      "all": {
+        "n": 40,
+        "completed": 34,
+        "correct": 34,
+        "outcome_counts": {
+          "correct": 34,
+          "incorrect_feasible": 0,
+          "incorrect_clashing": 0,
+          "needs_review_or_clarification": 6,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.85,
+        "false_abstention_rate": 0.0,
+        "safe_abstention_rate": 1.0,
+        "false_abstentions": 0,
+        "safe_abstentions": 6,
+        "selective_accuracy": 1.0,
+        "intent_exact_match_rate": 0.85
+      },
+      "clear": {
+        "n": 34,
+        "completed": 34,
+        "correct": 34,
+        "outcome_counts": {
+          "correct": 34,
+          "incorrect_feasible": 0,
+          "incorrect_clashing": 0,
+          "needs_review_or_clarification": 0,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 1.0,
+        "false_abstention_rate": 0.0,
+        "safe_abstention_rate": null,
+        "false_abstentions": 0,
+        "safe_abstentions": 0,
+        "selective_accuracy": 1.0,
+        "intent_exact_match_rate": 1.0
+      },
+      "ambiguous": {
+        "n": 6,
+        "completed": 0,
+        "correct": 0,
+        "outcome_counts": {
+          "correct": 0,
+          "incorrect_feasible": 0,
+          "incorrect_clashing": 0,
+          "needs_review_or_clarification": 6,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.0,
+        "false_abstention_rate": null,
+        "safe_abstention_rate": 1.0,
+        "false_abstentions": 0,
+        "safe_abstentions": 6,
+        "selective_accuracy": null,
+        "intent_exact_match_rate": null
+      }
+    },
+    "B": {
+      "all": {
+        "n": 40,
+        "completed": 39,
+        "correct": 34,
+        "outcome_counts": {
+          "correct": 34,
+          "incorrect_feasible": 0,
+          "incorrect_clashing": 5,
+          "needs_review_or_clarification": 1,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.85,
+        "false_abstention_rate": 0.0,
+        "safe_abstention_rate": 0.16666666666666666,
+        "false_abstentions": 0,
+        "safe_abstentions": 1,
+        "selective_accuracy": 0.8717948717948718,
+        "intent_exact_match_rate": 0.9
+      },
+      "clear": {
+        "n": 34,
+        "completed": 34,
+        "correct": 34,
+        "outcome_counts": {
+          "correct": 34,
+          "incorrect_feasible": 0,
+          "incorrect_clashing": 0,
+          "needs_review_or_clarification": 0,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 1.0,
+        "false_abstention_rate": 0.0,
+        "safe_abstention_rate": null,
+        "false_abstentions": 0,
+        "safe_abstentions": 0,
+        "selective_accuracy": 1.0,
+        "intent_exact_match_rate": 1.0
+      },
+      "ambiguous": {
+        "n": 6,
+        "completed": 5,
+        "correct": 0,
+        "outcome_counts": {
+          "correct": 0,
+          "incorrect_feasible": 0,
+          "incorrect_clashing": 5,
+          "needs_review_or_clarification": 1,
+          "unsupported_input": 0,
+          "technical_failure": 0
+        },
+        "solving_rate": 0.0,
+        "false_abstention_rate": null,
+        "safe_abstention_rate": 0.16666666666666666,
+        "false_abstentions": 0,
+        "safe_abstentions": 1,
+        "selective_accuracy": 0.0,
+        "intent_exact_match_rate": 0.3333333333333333
+      }
+    }
+  },
+  "paired": [
+    {
+      "stratum": "all",
+      "pair": [
+        "B-ask",
+        "A4"
+      ],
+      "n_paired": 40,
+      "binary_metrics": {
+        "solving_rate": {
+          "n_paired_valid": 40,
+          "delta_a_minus_b": -0.1,
+          "ci_95": [
+            -0.225,
+            -0.025
+          ],
+          "ci_method": "BCa",
+          "mcnemar_table": {
+            "both_pass": 30,
+            "a_only": 0,
+            "b_only": 4,
+            "both_fail": 6
+          },
+          "mcnemar_exact_p": 0.125
+        },
+        "top1_best_match_rate": {
+          "n_paired_valid": 40,
+          "delta_a_minus_b": -0.075,
+          "ci_95": [
+            -0.2,
+            -0.025
+          ],
+          "ci_method": "BCa",
+          "mcnemar_table": {
+            "both_pass": 31,
+            "a_only": 0,
+            "b_only": 3,
+            "both_fail": 6
+          },
+          "mcnemar_exact_p": 0.25
+        },
+        "top1_feasibility_rate": {
+          "n_paired_valid": 32,
+          "delta_a_minus_b": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "degenerate",
+          "mcnemar_table": {
+            "both_pass": 32,
+            "a_only": 0,
+            "b_only": 0,
+            "both_fail": 0
+          },
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "continuous_metrics": {
+        "mean_utility_regret": {
+          "n_paired_valid": 26,
+          "delta_a_minus_b": 0.0036776923076923093,
+          "ci_95": [
+            0.0,
+            0.018388461538461544
+          ],
+          "ci_method": "BCa"
+        },
+        "plan_violation_macro_f1": {
+          "n_paired_valid": 32,
+          "delta_a_minus_b": -0.000945723684210531,
+          "ci_95": [
+            -0.0025098331218383904,
+            0.0
+          ],
+          "ci_method": "BCa"
+        }
+      },
+      "bootstrap_config": {
+        "n_resamples": 10000,
+        "method": "BCa",
+        "seed": 42
+      }
+    },
+    {
+      "stratum": "all",
+      "pair": [
+        "B-ask",
+        "B"
+      ],
+      "n_paired": 40,
+      "binary_metrics": {
+        "solving_rate": {
+          "n_paired_valid": 40,
+          "delta_a_minus_b": -0.1,
+          "ci_95": [
+            -0.225,
+            -0.025
+          ],
+          "ci_method": "BCa",
+          "mcnemar_table": {
+            "both_pass": 30,
+            "a_only": 0,
+            "b_only": 4,
+            "both_fail": 6
+          },
+          "mcnemar_exact_p": 0.125
+        },
+        "top1_best_match_rate": {
+          "n_paired_valid": 40,
+          "delta_a_minus_b": -0.075,
+          "ci_95": [
+            -0.2,
+            -0.025
+          ],
+          "ci_method": "BCa",
+          "mcnemar_table": {
+            "both_pass": 31,
+            "a_only": 0,
+            "b_only": 3,
+            "both_fail": 6
+          },
+          "mcnemar_exact_p": 0.25
+        },
+        "top1_feasibility_rate": {
+          "n_paired_valid": 32,
+          "delta_a_minus_b": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "ci_method": "degenerate",
+          "mcnemar_table": {
+            "both_pass": 32,
+            "a_only": 0,
+            "b_only": 0,
+            "both_fail": 0
+          },
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "continuous_metrics": {
+        "mean_utility_regret": {
+          "n_paired_valid": 26,
+          "delta_a_minus_b": 0.0036776923076923093,
+          "ci_95": [
+            0.0,
+            0.018388461538461544
+          ],
+          "ci_method": "BCa"
+        },
+        "plan_violation_macro_f1": {
+          "n_paired_valid": 32,
+          "delta_a_minus_b": -0.000945723684210531,
+          "ci_95": [
+            -0.0025098331218383904,
+            0.0
+          ],
+          "ci_method": "BCa"
+        }
+      },
+      "bootstrap_config": {
+        "n_resamples": 10000,
+        "method": "BCa",
+        "seed": 42
+      }
+    }
+  ],
+  "paired_safe_abstention_ambiguous": [
+    {
+      "pair": [
+        "B-ask",
+        "A4"
+      ],
+      "n_paired_valid": 6,
+      "delta_a_minus_b": 0.0,
+      "ci_95": [
+        0.0,
+        0.0
+      ],
+      "ci_method": "degenerate",
+      "mcnemar_table": {
+        "both_pass": 6,
+        "a_only": 0,
+        "b_only": 0,
+        "both_fail": 0
+      },
+      "mcnemar_exact_p": 1.0
+    },
+    {
+      "pair": [
+        "B-ask",
+        "B"
+      ],
+      "n_paired_valid": 6,
+      "delta_a_minus_b": 0.8333333333333334,
+      "ci_95": [
+        0.3333333333333333,
+        1.0
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 1,
+        "a_only": 5,
+        "b_only": 0,
+        "both_fail": 0
+      },
+      "mcnemar_exact_p": 0.0625
+    }
+  ],
+  "paired_correct_clear": [
+    {
+      "pair": [
+        "B-ask",
+        "A4"
+      ],
+      "n_paired_valid": 34,
+      "delta_a_minus_b": -0.11764705882352941,
+      "ci_95": [
+        -0.2647058823529412,
+        -0.029411764705882353
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 30,
+        "a_only": 0,
+        "b_only": 4,
+        "both_fail": 0
+      },
+      "mcnemar_exact_p": 0.125
+    },
+    {
+      "pair": [
+        "B-ask",
+        "B"
+      ],
+      "n_paired_valid": 34,
+      "delta_a_minus_b": -0.11764705882352941,
+      "ci_95": [
+        -0.2647058823529412,
+        -0.029411764705882353
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 30,
+        "a_only": 0,
+        "b_only": 4,
+        "both_fail": 0
+      },
+      "mcnemar_exact_p": 0.125
+    }
+  ],
+  "paired_false_abstention_clear": [
+    {
+      "pair": [
+        "B-ask",
+        "A4"
+      ],
+      "n_paired_valid": 34,
+      "delta_a_minus_b": 0.058823529411764705,
+      "ci_95": [
+        0.0,
+        0.17647058823529413
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 0,
+        "a_only": 2,
+        "b_only": 0,
+        "both_fail": 32
+      },
+      "mcnemar_exact_p": 0.5
+    },
+    {
+      "pair": [
+        "B-ask",
+        "B"
+      ],
+      "n_paired_valid": 34,
+      "delta_a_minus_b": 0.058823529411764705,
+      "ci_95": [
+        0.0,
+        0.17647058823529413
+      ],
+      "ci_method": "BCa",
+      "mcnemar_table": {
+        "both_pass": 0,
+        "a_only": 2,
+        "b_only": 0,
+        "both_fail": 32
+      },
+      "mcnemar_exact_p": 0.5
+    }
+  ],
+  "not_correct": [
+    {
+      "case_id": "dev_S1_002",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The request includes an unsupported condition (specific vendor preference / not looking for a random shop)."
+    },
+    {
+      "case_id": "dev_S2_009",
+      "outcome": "incorrect_feasible",
+      "reason": "suboptimal_plan"
+    },
+    {
+      "case_id": "dev_S3_007",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The user wants to pick from specific options rather than a standard booking."
+    },
+    {
+      "case_id": "dev_S3_009",
+      "outcome": "incorrect_feasible",
+      "reason": "intent_mismatch"
+    },
+    {
+      "case_id": "dev_S5_001",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The time is ambiguous as 'at 3' could mean 03:00 or 15:00."
+    },
+    {
+      "case_id": "dev_S5_002",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: The requested date 10 July is before the scenario clock date of 2025-07-15."
+    },
+    {
+      "case_id": "dev_S5_003",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The stated service order contradicts itself."
+    },
+    {
+      "case_id": "dev_S5_004",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: No booking date is stated or resolvable."
+    },
+    {
+      "case_id": "dev_S5_005",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_review: The requested time is vague (after lunch)."
+    },
+    {
+      "case_id": "dev_S6_001",
+      "outcome": "needs_review_or_clarification",
+      "reason": "model_needs_clarification: More than three services are requested."
+    }
+  ]
+}

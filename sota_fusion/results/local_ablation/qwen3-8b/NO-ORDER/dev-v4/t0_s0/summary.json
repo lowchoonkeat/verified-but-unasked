@@ -1,0 +1,39 @@
+{
+  "model": "qwen3-8b",
+  "condition": "NO-ORDER",
+  "pack": "dev-v4",
+  "temperature": 0.0,
+  "seed": 0,
+  "n": 40,
+  "n_clear": 34,
+  "n_unclear": 6,
+  "correct": 13,
+  "false_stops": 0,
+  "correct_stops": 0,
+  "technical_failures": 0,
+  "valid_json": 40,
+  "finish_reasons": {
+    "stop": 40
+  },
+  "calls_with_reasoning_content": 0,
+  "seconds_per_call": {
+    "mean": 3.22,
+    "median": 3.178,
+    "max": 4.483
+  },
+  "new_calls_this_invocation": 40,
+  "wall_seconds_this_invocation": 32.5,
+  "tokens": {
+    "prompt_tokens": 19745,
+    "output_tokens": 3962
+  },
+  "z3_engine_sat_agree": "38/38",
+  "outcomes": {
+    "correct": 13,
+    "incorrect_feasible": 16,
+    "incorrect_clashing": 11,
+    "needs_review_or_clarification": 0,
+    "unsupported_input": 0,
+    "technical_failure": 0
+  }
+}

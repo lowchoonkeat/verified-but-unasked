@@ -1,0 +1,55 @@
+{
+  "model": "qwen3-8b",
+  "model_file": "Qwen3-8B-Q4_K_M.gguf",
+  "quantization": "Q4_K_M",
+  "gguf_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+  "llama_cpp_build": "b13605-2cd6e67b0",
+  "server": {
+    "cmd": [
+      "<ROOT>\\local_models\\llama\\llama-server.exe",
+      "-m",
+      "<ROOT>\\local_models\\gguf\\Qwen3-8B-Q4_K_M.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8077",
+      "-ngl",
+      "999",
+      "--parallel",
+      "4",
+      "-c",
+      "16384",
+      "--jinja"
+    ],
+    "slots": 4,
+    "ctx_per_slot": 4096,
+    "n_ctx_per_slot": 4096
+  },
+  "sampling": {
+    "temperature": 0.7,
+    "seed": 2,
+    "max_tokens": 2048,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "cache_prompt": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "workers": 4,
+  "condition": "NEUTRAL",
+  "adapter_config_id": "abl-neutral-v1",
+  "pack": "test-v4",
+  "split": "held_out",
+  "n_cases": 200,
+  "pack_sha256": "af243ddc2c80253ce704d609dc20b6058c38b05004fe17a632d2026068aafc15",
+  "system_sha256": "fd342f792a2818cce88a74001477c240805b48e02ae74fa68bdeb0817e659191",
+  "schema_sha256": "f41fe1293872600241c93976cb2df361dec06a3f54d0e6d238c68cfb7ef47c27",
+  "schema_sent_sha256": "b4c97f93bda0b9d76562181f1f0e5f7f5dee20034a3b569db75e2786376da441",
+  "plan_sha256": "a5e14ae67a19c2f1efc7a39adb94d7bde971ff668e0cb542179c3cca06650138",
+  "created_utc": "2026-12-22T19:34:29.757535+00:00",
+  "plan": "ABLATION_PLAN.md",
+  "system": "Translate a customer's booking request into constraints for a solver. Use only what the request states; put null for anything not stated. services: the requested services, mapped to Hair, Nail, Facial, Badminton, Gym, Swimming. date: the one requested day as YYYY-MM-DD, resolved against the scenario clock. time_start and time_end: the earliest start and latest end of the whole visit, 24-hour HH:MM; give only the side that is stated, and null for vague wording without a clock time or a definite part of the day. order: the services in visit sequence, only if the request states a sequence (a plain list joined by 'and' is not an order). budget: the total limit in RM. distance: the limit in km from central Kuala Lumpur.\n\n### 3. Ranking Feasible Plans\nRank all feasible plans in descending order of utility:\n- `review_quality = (mean_review_score - 1.0) / 4.0`\n- `total_consecutive_travel_km` = sum of `distance_km` from `travel_matrix` across consecutive pairs in the same visit sequence defined above (`0.0` for same-vendor pairs)\n- `proximity = max(0.0, 1.0 - total_consecutive_travel_km / 20.0)`\n- `U = 0.6 * review_quality + 0.4 * proximity`\nBreak ties in this exact order:\n1. Lower total price\n2. Earlier first service start time\n3. Lexicographically smaller **sorted** tuple of slot IDs\n### 3. Ranking Feasible Plans\nRank all feasible plans in descending order of utility:\n- `review_quality = (mean_review_score - 1.0) / 4.0`\n- `total_consecutive_travel_km` = sum of `distance_km` from `travel_matrix` across consecutive pairs in the same visit sequence defined above (`0.0` for same-vendor pairs)\n- `proximity = max(0.0, 1.0 - total_consecutive_travel_km / 20.0)`\n- `U = 0.6 * review_quality + 0.4 * proximity`"
+}

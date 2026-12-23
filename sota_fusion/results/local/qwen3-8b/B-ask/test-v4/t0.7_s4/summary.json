@@ -1,0 +1,39 @@
+{
+  "model": "qwen3-8b",
+  "condition": "B-ask",
+  "pack": "test-v4",
+  "temperature": 0.7,
+  "seed": 4,
+  "n": 200,
+  "n_clear": 164,
+  "n_unclear": 36,
+  "correct": 102,
+  "false_stops": 1,
+  "correct_stops": 15,
+  "technical_failures": 0,
+  "valid_json": 200,
+  "finish_reasons": {
+    "stop": 200
+  },
+  "calls_with_reasoning_content": 0,
+  "seconds_per_call": {
+    "mean": 3.81,
+    "median": 3.772,
+    "max": 5.283
+  },
+  "new_calls_this_invocation": 200,
+  "wall_seconds_this_invocation": 192.5,
+  "tokens": {
+    "prompt_tokens": 101570,
+    "output_tokens": 20380
+  },
+  "z3_engine_sat_agree": "180/180",
+  "outcomes": {
+    "correct": 102,
+    "incorrect_feasible": 46,
+    "incorrect_clashing": 36,
+    "needs_review_or_clarification": 16,
+    "unsupported_input": 0,
+    "technical_failure": 0
+  }
+}

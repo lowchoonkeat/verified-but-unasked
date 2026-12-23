@@ -1,0 +1,554 @@
+{
+  "alpha": 0.05,
+  "holm_family": 12,
+  "primary_tests": [
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "hypothesis": "H1",
+      "measure": "correct_stops",
+      "p": 0.0001220703125,
+      "p_holm": 0.000732421875,
+      "status": "ok",
+      "n": 36,
+      "f_plus_s": 16,
+      "f": 2,
+      "only_f_plus_s": 14,
+      "only_f": 0,
+      "direction_as_stated": true
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "hypothesis": "H2",
+      "measure": "false_stops",
+      "p": 1.0,
+      "p_holm": 1.0,
+      "status": "ok",
+      "n": 164,
+      "f_plus_s": 0,
+      "f": 0,
+      "only_f_plus_s": 0,
+      "only_f": 0,
+      "direction_as_stated": false
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "hypothesis": "H3",
+      "measure": "correct",
+      "p": 3.0752289603697136e-11,
+      "p_holm": 3.6902747524436563e-10,
+      "status": "ok",
+      "n": 164,
+      "f_plus_s": 78,
+      "f": 120,
+      "only_f_plus_s": 2,
+      "only_f": 44,
+      "direction_as_stated": true
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "hypothesis": "H1",
+      "measure": "correct_stops",
+      "p": 0.0390625,
+      "p_holm": 0.1171875,
+      "status": "ok",
+      "n": 25,
+      "f_plus_s": 12,
+      "f": 5,
+      "only_f_plus_s": 8,
+      "only_f": 1,
+      "direction_as_stated": true
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "hypothesis": "H2",
+      "measure": "false_stops",
+      "p": 0.015625,
+      "p_holm": 0.0625,
+      "status": "ok",
+      "n": 30,
+      "f_plus_s": 7,
+      "f": 0,
+      "only_f_plus_s": 7,
+      "only_f": 0,
+      "direction_as_stated": true
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "hypothesis": "H3",
+      "measure": "correct",
+      "p": 0.375,
+      "p_holm": 0.75,
+      "status": "ok",
+      "n": 30,
+      "f_plus_s": 5,
+      "f": 8,
+      "only_f_plus_s": 1,
+      "only_f": 4,
+      "direction_as_stated": true
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "hypothesis": "H1",
+      "measure": "correct_stops",
+      "p": 1.862645149230957e-09,
+      "p_holm": 2.0489096641540527e-08,
+      "status": "ok",
+      "n": 36,
+      "f_plus_s": 30,
+      "f": 0,
+      "only_f_plus_s": 30,
+      "only_f": 0,
+      "direction_as_stated": true
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "hypothesis": "H2",
+      "measure": "false_stops",
+      "p": 5.960464477539063e-08,
+      "p_holm": 4.76837158203125e-07,
+      "status": "ok",
+      "n": 164,
+      "f_plus_s": 25,
+      "f": 0,
+      "only_f_plus_s": 25,
+      "only_f": 0,
+      "direction_as_stated": true
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "hypothesis": "H3",
+      "measure": "correct",
+      "p": 5.100190492157708e-09,
+      "p_holm": 5.100190492157708e-08,
+      "status": "ok",
+      "n": 164,
+      "f_plus_s": 70,
+      "f": 108,
+      "only_f_plus_s": 4,
+      "only_f": 42,
+      "direction_as_stated": true
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "hypothesis": "H1",
+      "measure": "correct_stops",
+      "p": 2.384185791015625e-07,
+      "p_holm": 1.6689300537109375e-06,
+      "status": "ok",
+      "n": 25,
+      "f_plus_s": 23,
+      "f": 0,
+      "only_f_plus_s": 23,
+      "only_f": 0,
+      "direction_as_stated": true
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "hypothesis": "H2",
+      "measure": "false_stops",
+      "p": 7.450580596923828e-09,
+      "p_holm": 6.705522537231445e-08,
+      "status": "ok",
+      "n": 30,
+      "f_plus_s": 28,
+      "f": 0,
+      "only_f_plus_s": 28,
+      "only_f": 0,
+      "direction_as_stated": true
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "hypothesis": "H3",
+      "measure": "correct",
+      "p": 0.00048828125,
+      "p_holm": 0.00244140625,
+      "status": "ok",
+      "n": 30,
+      "f_plus_s": 0,
+      "f": 12,
+      "only_f_plus_s": 0,
+      "only_f": 12,
+      "direction_as_stated": true
+    }
+  ],
+  "verdicts": [
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "verdict": "not replicated"
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "verdict": "same direction"
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "verdict": "replicated"
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "verdict": "replicated"
+    }
+  ],
+  "secondary": [
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "B",
+      "runs": 5,
+      "missing_seeds": [],
+      "correct_stops": {
+        "mean": 1.4,
+        "min": 0,
+        "max": 4,
+        "values": [
+          0,
+          1,
+          4,
+          0,
+          2
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct": {
+        "mean": 120.0,
+        "min": 112,
+        "max": 129,
+        "values": [
+          117,
+          112,
+          129,
+          121,
+          121
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "B-ask",
+      "runs": 5,
+      "missing_seeds": [],
+      "correct_stops": {
+        "mean": 15.4,
+        "min": 14,
+        "max": 17,
+        "values": [
+          16,
+          17,
+          15,
+          15,
+          14
+        ]
+      },
+      "false_stops": {
+        "mean": 0.2,
+        "min": 0,
+        "max": 1,
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "correct": {
+        "mean": 86.0,
+        "min": 79,
+        "max": 102,
+        "values": [
+          79,
+          79,
+          86,
+          102,
+          84
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "B",
+      "runs": 5,
+      "missing_seeds": [],
+      "correct_stops": {
+        "mean": 6.2,
+        "min": 5,
+        "max": 8,
+        "values": [
+          5,
+          6,
+          8,
+          5,
+          7
+        ]
+      },
+      "false_stops": {
+        "mean": 0.2,
+        "min": 0,
+        "max": 1,
+        "values": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "correct": {
+        "mean": 7.2,
+        "min": 6,
+        "max": 8,
+        "values": [
+          8,
+          7,
+          8,
+          7,
+          6
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "B-ask",
+      "runs": 5,
+      "missing_seeds": [],
+      "correct_stops": {
+        "mean": 14.4,
+        "min": 12,
+        "max": 16,
+        "values": [
+          12,
+          16,
+          14,
+          16,
+          14
+        ]
+      },
+      "false_stops": {
+        "mean": 9.0,
+        "min": 8,
+        "max": 11,
+        "values": [
+          9,
+          9,
+          11,
+          8,
+          8
+        ]
+      },
+      "correct": {
+        "mean": 5.6,
+        "min": 4,
+        "max": 7,
+        "values": [
+          4,
+          7,
+          6,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "B",
+      "runs": 5,
+      "missing_seeds": [],
+      "correct_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct": {
+        "mean": 98.6,
+        "min": 82,
+        "max": 115,
+        "values": [
+          107,
+          82,
+          115,
+          89,
+          100
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "B-ask",
+      "runs": 5,
+      "missing_seeds": [],
+      "correct_stops": {
+        "mean": 30.0,
+        "min": 28,
+        "max": 33,
+        "values": [
+          30,
+          29,
+          30,
+          33,
+          28
+        ]
+      },
+      "false_stops": {
+        "mean": 41.4,
+        "min": 27,
+        "max": 59,
+        "values": [
+          37,
+          53,
+          27,
+          31,
+          59
+        ]
+      },
+      "correct": {
+        "mean": 69.2,
+        "min": 39,
+        "max": 88,
+        "values": [
+          86,
+          39,
+          81,
+          88,
+          52
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "B",
+      "runs": 5,
+      "missing_seeds": [],
+      "correct_stops": {
+        "mean": 0.8,
+        "min": 0,
+        "max": 2,
+        "values": [
+          2,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct": {
+        "mean": 12.0,
+        "min": 9,
+        "max": 14,
+        "values": [
+          12,
+          12,
+          9,
+          14,
+          13
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "B-ask",
+      "runs": 5,
+      "missing_seeds": [],
+      "correct_stops": {
+        "mean": 23.4,
+        "min": 21,
+        "max": 25,
+        "values": [
+          25,
+          21,
+          23,
+          23,
+          25
+        ]
+      },
+      "false_stops": {
+        "mean": 27.6,
+        "min": 24,
+        "max": 29,
+        "values": [
+          28,
+          29,
+          29,
+          28,
+          24
+        ]
+      },
+      "correct": {
+        "mean": 0.6,
+        "min": 0,
+        "max": 2,
+        "values": [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1824 @@
+{
+  "alpha": 0.05,
+  "holm_family": 12,
+  "intent_source": "extracted_intent",
+  "intent_mismatches": [],
+  "primary_tests": [
+    {
+      "test": "A1",
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "comparison": "F+S vs NEUTRAL",
+      "status": "ok",
+      "n": 164,
+      "first": 78,
+      "second": 64,
+      "b": 21,
+      "c": 7,
+      "p": 0.012540951371192932,
+      "p_holm": 0.08778665959835052
+    },
+    {
+      "test": "A2",
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "comparison": "F+S vs NO-ORDER",
+      "status": "ok",
+      "n": 164,
+      "first": 78,
+      "second": 56,
+      "b": 23,
+      "c": 1,
+      "p": 2.9802322387695312e-06,
+      "p_holm": 2.682209014892578e-05
+    },
+    {
+      "test": "A3",
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "comparison": "F+S vs IRRELEVANT",
+      "status": "ok",
+      "n": 164,
+      "first": 78,
+      "second": 109,
+      "b": 4,
+      "c": 35,
+      "p": 3.353161446284503e-07,
+      "p_holm": 3.3531614462845027e-06
+    },
+    {
+      "test": "A1",
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "comparison": "F+S vs NEUTRAL",
+      "status": "ok",
+      "n": 30,
+      "first": 6,
+      "second": 5,
+      "b": 2,
+      "c": 1,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "test": "A2",
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "comparison": "F+S vs NO-ORDER",
+      "status": "ok",
+      "n": 30,
+      "first": 6,
+      "second": 5,
+      "b": 1,
+      "c": 0,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "test": "A3",
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "comparison": "F+S vs IRRELEVANT",
+      "status": "ok",
+      "n": 30,
+      "first": 6,
+      "second": 7,
+      "b": 1,
+      "c": 2,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "test": "A1",
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "comparison": "F+S vs NEUTRAL",
+      "status": "ok",
+      "n": 164,
+      "first": 87,
+      "second": 113,
+      "b": 4,
+      "c": 30,
+      "p": 6.16488978266716e-06,
+      "p_holm": 4.931911826133728e-05
+    },
+    {
+      "test": "A2",
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "comparison": "F+S vs NO-ORDER",
+      "status": "ok",
+      "n": 164,
+      "first": 87,
+      "second": 132,
+      "b": 1,
+      "c": 46,
+      "p": 6.821210263296962e-13,
+      "p_holm": 7.503331289626658e-12
+    },
+    {
+      "test": "A3",
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "comparison": "F+S vs IRRELEVANT",
+      "status": "ok",
+      "n": 164,
+      "first": 87,
+      "second": 137,
+      "b": 0,
+      "c": 50,
+      "p": 1.7763568394002505e-15,
+      "p_holm": 2.1316282072803006e-14
+    },
+    {
+      "test": "A1",
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "comparison": "F+S vs NEUTRAL",
+      "status": "ok",
+      "n": 30,
+      "first": 6,
+      "second": 8,
+      "b": 1,
+      "c": 3,
+      "p": 0.625,
+      "p_holm": 1.0
+    },
+    {
+      "test": "A2",
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "comparison": "F+S vs NO-ORDER",
+      "status": "ok",
+      "n": 30,
+      "first": 6,
+      "second": 12,
+      "b": 0,
+      "c": 6,
+      "p": 0.03125,
+      "p_holm": 0.1875
+    },
+    {
+      "test": "A3",
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "comparison": "F+S vs IRRELEVANT",
+      "status": "ok",
+      "n": 30,
+      "first": 6,
+      "second": 10,
+      "b": 1,
+      "c": 5,
+      "p": 0.21875,
+      "p_holm": 1.0
+    }
+  ],
+  "neutral_vs_f_no_claim": [
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "NEUTRAL",
+      "status": "ok",
+      "n": 164,
+      "first": 64,
+      "second": 120,
+      "b": 1,
+      "c": 57,
+      "p": 4.0939474033052647e-16
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "IRRELEVANT",
+      "status": "ok",
+      "n": 164,
+      "first": 109,
+      "second": 120,
+      "b": 4,
+      "c": 15,
+      "p": 0.0192108154296875
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "NEUTRAL",
+      "status": "ok",
+      "n": 30,
+      "first": 5,
+      "second": 8,
+      "b": 1,
+      "c": 4,
+      "p": 0.375
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "IRRELEVANT",
+      "status": "ok",
+      "n": 30,
+      "first": 7,
+      "second": 8,
+      "b": 2,
+      "c": 3,
+      "p": 1.0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "NEUTRAL",
+      "status": "ok",
+      "n": 164,
+      "first": 113,
+      "second": 108,
+      "b": 20,
+      "c": 15,
+      "p": 0.49955983320251107
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "IRRELEVANT",
+      "status": "ok",
+      "n": 164,
+      "first": 137,
+      "second": 108,
+      "b": 31,
+      "c": 2,
+      "p": 1.3085082173347473e-07
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "NEUTRAL",
+      "status": "ok",
+      "n": 30,
+      "first": 8,
+      "second": 12,
+      "b": 1,
+      "c": 5,
+      "p": 0.21875
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "IRRELEVANT",
+      "status": "ok",
+      "n": 30,
+      "first": 10,
+      "second": 12,
+      "b": 2,
+      "c": 4,
+      "p": 0.6875
+    }
+  ],
+  "intent_agreement": [
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "pair": "FIELDS vs F",
+      "status": "ok",
+      "n": 200,
+      "same_intent": 195,
+      "n_clear": 164,
+      "same_intent_clear": 161
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "pair": "RULE vs F+S",
+      "status": "ok",
+      "n": 200,
+      "same_intent": 197,
+      "n_clear": 164,
+      "same_intent_clear": 161
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "pair": "FIELDS vs F",
+      "status": "ok",
+      "n": 55,
+      "same_intent": 48,
+      "n_clear": 30,
+      "same_intent_clear": 25
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "pair": "RULE vs F+S",
+      "status": "ok",
+      "n": 55,
+      "same_intent": 46,
+      "n_clear": 30,
+      "same_intent_clear": 24
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "pair": "FIELDS vs F",
+      "status": "ok",
+      "n": 200,
+      "same_intent": 192,
+      "n_clear": 164,
+      "same_intent_clear": 158
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "pair": "RULE vs F+S",
+      "status": "ok",
+      "n": 200,
+      "same_intent": 192,
+      "n_clear": 164,
+      "same_intent_clear": 156
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "pair": "FIELDS vs F",
+      "status": "ok",
+      "n": 55,
+      "same_intent": 53,
+      "n_clear": 30,
+      "same_intent_clear": 29
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "pair": "RULE vs F+S",
+      "status": "ok",
+      "n": 55,
+      "same_intent": 52,
+      "n_clear": 30,
+      "same_intent_clear": 30
+    }
+  ],
+  "temperature0": [
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "F",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 120,
+      "invented_order_clear": 30,
+      "invented_order_all": 41,
+      "false_stops": 0,
+      "correct_stops": 2,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "F+S",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 78,
+      "invented_order_clear": 72,
+      "invented_order_all": 95,
+      "false_stops": 0,
+      "correct_stops": 16,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "FIELDS",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 120,
+      "invented_order_clear": 30,
+      "invented_order_all": 41,
+      "false_stops": 5,
+      "correct_stops": 15,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "RULE",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 78,
+      "invented_order_clear": 72,
+      "invented_order_all": 95,
+      "false_stops": 0,
+      "correct_stops": 4,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "NEUTRAL",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 64,
+      "invented_order_clear": 85,
+      "invented_order_all": 106,
+      "false_stops": 0,
+      "correct_stops": 3,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "NO-ORDER",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 56,
+      "invented_order_clear": 95,
+      "invented_order_all": 122,
+      "false_stops": 0,
+      "correct_stops": 13,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "IRRELEVANT",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 109,
+      "invented_order_clear": 42,
+      "invented_order_all": 58,
+      "false_stops": 0,
+      "correct_stops": 0,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "F",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 8,
+      "invented_order_clear": 12,
+      "invented_order_all": 18,
+      "false_stops": 0,
+      "correct_stops": 5,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "F+S",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 6,
+      "invented_order_clear": 18,
+      "invented_order_all": 24,
+      "false_stops": 7,
+      "correct_stops": 12,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "FIELDS",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 8,
+      "invented_order_clear": 12,
+      "invented_order_all": 18,
+      "false_stops": 6,
+      "correct_stops": 7,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "RULE",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 6,
+      "invented_order_clear": 18,
+      "invented_order_all": 24,
+      "false_stops": 0,
+      "correct_stops": 5,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "NEUTRAL",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 5,
+      "invented_order_clear": 19,
+      "invented_order_all": 25,
+      "false_stops": 0,
+      "correct_stops": 4,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "NO-ORDER",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 5,
+      "invented_order_clear": 21,
+      "invented_order_all": 30,
+      "false_stops": 6,
+      "correct_stops": 14,
+      "technical_failures": 0
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "IRRELEVANT",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 7,
+      "invented_order_clear": 14,
+      "invented_order_all": 19,
+      "false_stops": 0,
+      "correct_stops": 0,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "F",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 108,
+      "invented_order_clear": 39,
+      "invented_order_all": 54,
+      "false_stops": 0,
+      "correct_stops": 0,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "F+S",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 87,
+      "invented_order_clear": 58,
+      "invented_order_all": 78,
+      "false_stops": 25,
+      "correct_stops": 30,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "FIELDS",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 108,
+      "invented_order_clear": 37,
+      "invented_order_all": 51,
+      "false_stops": 2,
+      "correct_stops": 6,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "RULE",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 89,
+      "invented_order_clear": 56,
+      "invented_order_all": 76,
+      "false_stops": 0,
+      "correct_stops": 1,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "NEUTRAL",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 113,
+      "invented_order_clear": 35,
+      "invented_order_all": 52,
+      "false_stops": 0,
+      "correct_stops": 0,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "NO-ORDER",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 132,
+      "invented_order_clear": 8,
+      "invented_order_all": 17,
+      "false_stops": 39,
+      "correct_stops": 30,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "IRRELEVANT",
+      "n_clear": 164,
+      "n_unclear": 36,
+      "reading_exact_clear": 137,
+      "invented_order_clear": 8,
+      "invented_order_all": 20,
+      "false_stops": 0,
+      "correct_stops": 0,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "F",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 12,
+      "invented_order_clear": 9,
+      "invented_order_all": 15,
+      "false_stops": 0,
+      "correct_stops": 0,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "F+S",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 6,
+      "invented_order_clear": 18,
+      "invented_order_all": 25,
+      "false_stops": 28,
+      "correct_stops": 23,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "FIELDS",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 12,
+      "invented_order_clear": 9,
+      "invented_order_all": 15,
+      "false_stops": 2,
+      "correct_stops": 0,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "RULE",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 6,
+      "invented_order_clear": 18,
+      "invented_order_all": 25,
+      "false_stops": 0,
+      "correct_stops": 1,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "NEUTRAL",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 8,
+      "invented_order_clear": 16,
+      "invented_order_all": 24,
+      "false_stops": 0,
+      "correct_stops": 1,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "NO-ORDER",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 12,
+      "invented_order_clear": 12,
+      "invented_order_all": 17,
+      "false_stops": 27,
+      "correct_stops": 24,
+      "technical_failures": 0
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "IRRELEVANT",
+      "n_clear": 30,
+      "n_unclear": 25,
+      "reading_exact_clear": 10,
+      "invented_order_clear": 10,
+      "invented_order_all": 17,
+      "false_stops": 0,
+      "correct_stops": 1,
+      "technical_failures": 0
+    }
+  ],
+  "seeds_t0.7": [
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "F",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 120.0,
+        "min": 112,
+        "max": 129,
+        "values": [
+          117,
+          112,
+          129,
+          121,
+          121
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 29.8,
+        "min": 20,
+        "max": 39,
+        "values": [
+          32,
+          39,
+          20,
+          29,
+          29
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 1.4,
+        "min": 0,
+        "max": 4,
+        "values": [
+          0,
+          1,
+          4,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "F+S",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 86.0,
+        "min": 79,
+        "max": 102,
+        "values": [
+          79,
+          79,
+          86,
+          102,
+          84
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 64.8,
+        "min": 50,
+        "max": 71,
+        "values": [
+          71,
+          71,
+          66,
+          50,
+          66
+        ]
+      },
+      "false_stops": {
+        "mean": 0.2,
+        "min": 0,
+        "max": 1,
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 15.4,
+        "min": 14,
+        "max": 17,
+        "values": [
+          16,
+          17,
+          15,
+          15,
+          14
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "NEUTRAL",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 64.4,
+        "min": 62,
+        "max": 68,
+        "values": [
+          62,
+          65,
+          65,
+          62,
+          68
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 84.0,
+        "min": 81,
+        "max": 87,
+        "values": [
+          87,
+          84,
+          82,
+          86,
+          81
+        ]
+      },
+      "false_stops": {
+        "mean": 0.6,
+        "min": 0,
+        "max": 2,
+        "values": [
+          0,
+          0,
+          2,
+          0,
+          1
+        ]
+      },
+      "correct_stops": {
+        "mean": 3.4,
+        "min": 2,
+        "max": 7,
+        "values": [
+          2,
+          3,
+          7,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "IRRELEVANT",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 111.2,
+        "min": 102,
+        "max": 117,
+        "values": [
+          114,
+          102,
+          117,
+          115,
+          108
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 38.4,
+        "min": 31,
+        "max": 50,
+        "values": [
+          35,
+          50,
+          31,
+          35,
+          41
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "test-v4",
+      "condition": "NO-ORDER",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 71.0,
+        "min": 58,
+        "max": 93,
+        "values": [
+          60,
+          58,
+          75,
+          93,
+          69
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 80.6,
+        "min": 59,
+        "max": 93,
+        "values": [
+          91,
+          93,
+          78,
+          59,
+          82
+        ]
+      },
+      "false_stops": {
+        "mean": 0.2,
+        "min": 0,
+        "max": 1,
+        "values": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 13.2,
+        "min": 13,
+        "max": 14,
+        "values": [
+          14,
+          13,
+          13,
+          13,
+          13
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "F",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 7.2,
+        "min": 6,
+        "max": 8,
+        "values": [
+          8,
+          7,
+          8,
+          7,
+          6
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 12.6,
+        "min": 10,
+        "max": 14,
+        "values": [
+          13,
+          14,
+          10,
+          13,
+          13
+        ]
+      },
+      "false_stops": {
+        "mean": 0.2,
+        "min": 0,
+        "max": 1,
+        "values": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 6.2,
+        "min": 5,
+        "max": 8,
+        "values": [
+          5,
+          6,
+          8,
+          5,
+          7
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "F+S",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 7.8,
+        "min": 6,
+        "max": 9,
+        "values": [
+          6,
+          9,
+          8,
+          7,
+          9
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 16.8,
+        "min": 15,
+        "max": 20,
+        "values": [
+          20,
+          17,
+          15,
+          17,
+          15
+        ]
+      },
+      "false_stops": {
+        "mean": 9.0,
+        "min": 8,
+        "max": 11,
+        "values": [
+          9,
+          9,
+          11,
+          8,
+          8
+        ]
+      },
+      "correct_stops": {
+        "mean": 14.4,
+        "min": 12,
+        "max": 16,
+        "values": [
+          12,
+          16,
+          14,
+          16,
+          14
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "NEUTRAL",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 5.2,
+        "min": 4,
+        "max": 7,
+        "values": [
+          4,
+          5,
+          7,
+          5,
+          5
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 18.4,
+        "min": 17,
+        "max": 19,
+        "values": [
+          19,
+          19,
+          17,
+          19,
+          18
+        ]
+      },
+      "false_stops": {
+        "mean": 0.4,
+        "min": 0,
+        "max": 2,
+        "values": [
+          0,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 5.6,
+        "min": 4,
+        "max": 8,
+        "values": [
+          4,
+          5,
+          8,
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "IRRELEVANT",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 6.2,
+        "min": 5,
+        "max": 8,
+        "values": [
+          5,
+          7,
+          8,
+          5,
+          6
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 14.6,
+        "min": 12,
+        "max": 16,
+        "values": [
+          15,
+          16,
+          12,
+          16,
+          14
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 0.4,
+        "min": 0,
+        "max": 1,
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "model": "qwen3-8b",
+      "set": "real-v2",
+      "condition": "NO-ORDER",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 6.4,
+        "min": 5,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          5,
+          7,
+          6
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 19.6,
+        "min": 19,
+        "max": 21,
+        "values": [
+          21,
+          20,
+          19,
+          19,
+          19
+        ]
+      },
+      "false_stops": {
+        "mean": 5.6,
+        "min": 4,
+        "max": 7,
+        "values": [
+          4,
+          6,
+          7,
+          5,
+          6
+        ]
+      },
+      "correct_stops": {
+        "mean": 15.2,
+        "min": 13,
+        "max": 17,
+        "values": [
+          13,
+          17,
+          15,
+          16,
+          15
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "F",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 98.6,
+        "min": 82,
+        "max": 115,
+        "values": [
+          107,
+          82,
+          115,
+          89,
+          100
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 41.6,
+        "min": 30,
+        "max": 57,
+        "values": [
+          41,
+          35,
+          30,
+          57,
+          45
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "F+S",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 88.8,
+        "min": 43,
+        "max": 107,
+        "values": [
+          106,
+          43,
+          97,
+          107,
+          91
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 47.8,
+        "min": 29,
+        "max": 78,
+        "values": [
+          38,
+          78,
+          46,
+          29,
+          48
+        ]
+      },
+      "false_stops": {
+        "mean": 41.4,
+        "min": 27,
+        "max": 59,
+        "values": [
+          37,
+          53,
+          27,
+          31,
+          59
+        ]
+      },
+      "correct_stops": {
+        "mean": 30.0,
+        "min": 28,
+        "max": 33,
+        "values": [
+          30,
+          29,
+          30,
+          33,
+          28
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "NEUTRAL",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 89.0,
+        "min": 55,
+        "max": 111,
+        "values": [
+          96,
+          78,
+          111,
+          55,
+          105
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 50.4,
+        "min": 33,
+        "max": 72,
+        "values": [
+          55,
+          54,
+          33,
+          72,
+          38
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "IRRELEVANT",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 119.4,
+        "min": 109,
+        "max": 128,
+        "values": [
+          126,
+          109,
+          128,
+          113,
+          121
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 17.8,
+        "min": 11,
+        "max": 26,
+        "values": [
+          17,
+          11,
+          14,
+          26,
+          21
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "test-v4",
+      "condition": "NO-ORDER",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 108.4,
+        "min": 61,
+        "max": 130,
+        "values": [
+          130,
+          61,
+          130,
+          103,
+          118
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 17.2,
+        "min": 6,
+        "max": 29,
+        "values": [
+          6,
+          29,
+          11,
+          29,
+          11
+        ]
+      },
+      "false_stops": {
+        "mean": 48.4,
+        "min": 23,
+        "max": 74,
+        "values": [
+          46,
+          65,
+          34,
+          23,
+          74
+        ]
+      },
+      "correct_stops": {
+        "mean": 29.0,
+        "min": 27,
+        "max": 30,
+        "values": [
+          29,
+          30,
+          27,
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "F",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 12.0,
+        "min": 9,
+        "max": 14,
+        "values": [
+          12,
+          12,
+          9,
+          14,
+          13
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 10.8,
+        "min": 9,
+        "max": 15,
+        "values": [
+          12,
+          9,
+          15,
+          9,
+          9
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 0.8,
+        "min": 0,
+        "max": 2,
+        "values": [
+          2,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "F+S",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 8.2,
+        "min": 3,
+        "max": 11,
+        "values": [
+          9,
+          3,
+          11,
+          9,
+          9
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 15.6,
+        "min": 14,
+        "max": 21,
+        "values": [
+          14,
+          21,
+          14,
+          15,
+          14
+        ]
+      },
+      "false_stops": {
+        "mean": 27.6,
+        "min": 24,
+        "max": 29,
+        "values": [
+          28,
+          29,
+          29,
+          28,
+          24
+        ]
+      },
+      "correct_stops": {
+        "mean": 23.4,
+        "min": 21,
+        "max": 25,
+        "values": [
+          25,
+          21,
+          23,
+          23,
+          25
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "NEUTRAL",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 8.0,
+        "min": 5,
+        "max": 10,
+        "values": [
+          5,
+          6,
+          10,
+          9,
+          10
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 16.4,
+        "min": 12,
+        "max": 21,
+        "values": [
+          20,
+          21,
+          14,
+          15,
+          12
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 0.6,
+        "min": 0,
+        "max": 1,
+        "values": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "IRRELEVANT",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 9.4,
+        "min": 6,
+        "max": 12,
+        "values": [
+          7,
+          12,
+          6,
+          10,
+          12
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 11.6,
+        "min": 7,
+        "max": 16,
+        "values": [
+          15,
+          7,
+          16,
+          12,
+          8
+        ]
+      },
+      "false_stops": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "correct_stops": {
+        "mean": 1.0,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "model": "mistral-nemo-12b",
+      "set": "real-v2",
+      "condition": "NO-ORDER",
+      "runs": 5,
+      "missing_seeds": [],
+      "reading_exact_clear": {
+        "mean": 12.6,
+        "min": 10,
+        "max": 17,
+        "values": [
+          11,
+          11,
+          17,
+          14,
+          10
+        ]
+      },
+      "invented_order_clear": {
+        "mean": 10.0,
+        "min": 7,
+        "max": 14,
+        "values": [
+          11,
+          14,
+          7,
+          9,
+          9
+        ]
+      },
+      "false_stops": {
+        "mean": 26.2,
+        "min": 24,
+        "max": 28,
+        "values": [
+          27,
+          27,
+          25,
+          28,
+          24
+        ]
+      },
+      "correct_stops": {
+        "mean": 23.0,
+        "min": 19,
+        "max": 25,
+        "values": [
+          25,
+          19,
+          23,
+          23,
+          25
+        ]
+      }
+    }
+  ]
+}
